@@ -20763,6 +20763,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1020902,
+    "description": "「咲希和心羽」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10209,
+    "id": 10209005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1020903,
     "description": "「咲希和心羽」初始称号",
     "rank": 5,
@@ -20862,6 +20871,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和心羽」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10209,
+    "id": 10209017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和心羽」心愿碎片",
     "rank": 16,
@@ -20949,6 +20967,15 @@
     "bondsGroupId": 10209,
     "id": 10209027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1020908,
+    "description": "「咲希和心羽」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10209,
+    "id": 10209028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -21042,6 +21069,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和心羽」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10209,
+    "id": 10209039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和心羽」心愿碎片",
     "rank": 36,
@@ -21129,6 +21165,15 @@
     "bondsGroupId": 10209,
     "id": 10209049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1020913,
+    "description": "「咲希和心羽」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10209,
+    "id": 10209050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -21222,6 +21267,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和心羽」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10209,
+    "id": 10209061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和心羽」心愿碎片",
     "rank": 56,
@@ -21309,6 +21363,15 @@
     "bondsGroupId": 10209,
     "id": 10209071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1020918,
+    "description": "「咲希和心羽」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10209,
+    "id": 10209072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -26136,6 +26199,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1021702,
+    "description": "「咲希和奏」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10217,
+    "id": 10217005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1021703,
     "description": "「咲希和奏」初始称号",
     "rank": 5,
@@ -26235,6 +26307,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和奏」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10217,
+    "id": 10217017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和奏」心愿碎片",
     "rank": 16,
@@ -26322,6 +26403,15 @@
     "bondsGroupId": 10217,
     "id": 10217027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1021708,
+    "description": "「咲希和奏」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10217,
+    "id": 10217028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -26415,6 +26505,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和奏」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10217,
+    "id": 10217039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和奏」心愿碎片",
     "rank": 36,
@@ -26502,6 +26601,15 @@
     "bondsGroupId": 10217,
     "id": 10217049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1021713,
+    "description": "「咲希和奏」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10217,
+    "id": 10217050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -26595,6 +26703,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和奏」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10217,
+    "id": 10217061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和奏」心愿碎片",
     "rank": 56,
@@ -26682,6 +26799,15 @@
     "bondsGroupId": 10217,
     "id": 10217071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1021718,
+    "description": "「咲希和奏」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10217,
+    "id": 10217072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -31563,6 +31689,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1022502,
+    "description": "「咲希和MEIKO」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10225,
+    "id": 10225005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1022503,
     "description": "「咲希和MEIKO」初始称号",
     "rank": 5,
@@ -31662,6 +31797,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和MEIKO」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10225,
+    "id": 10225017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和MEIKO」心愿碎片",
     "rank": 16,
@@ -31749,6 +31893,15 @@
     "bondsGroupId": 10225,
     "id": 10225027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1022508,
+    "description": "「咲希和MEIKO」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10225,
+    "id": 10225028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -31842,6 +31995,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和MEIKO」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10225,
+    "id": 10225039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和MEIKO」心愿碎片",
     "rank": 36,
@@ -31929,6 +32091,15 @@
     "bondsGroupId": 10225,
     "id": 10225049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1022513,
+    "description": "「咲希和MEIKO」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10225,
+    "id": 10225050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -32022,6 +32193,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「咲希和MEIKO」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10225,
+    "id": 10225061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「咲希和MEIKO」心愿碎片",
     "rank": 56,
@@ -32109,6 +32289,15 @@
     "bondsGroupId": 10225,
     "id": 10225071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1022518,
+    "description": "「咲希和MEIKO」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10225,
+    "id": 10225072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -36243,6 +36432,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1030902,
+    "description": "「穂波和心羽」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10309,
+    "id": 10309005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1030903,
     "description": "「穂波和心羽」初始称号",
     "rank": 5,
@@ -36342,6 +36540,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和心羽」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10309,
+    "id": 10309017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和心羽」心愿碎片",
     "rank": 16,
@@ -36429,6 +36636,15 @@
     "bondsGroupId": 10309,
     "id": 10309027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1030908,
+    "description": "「穂波和心羽」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10309,
+    "id": 10309028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -36522,6 +36738,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和心羽」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10309,
+    "id": 10309039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和心羽」心愿碎片",
     "rank": 36,
@@ -36609,6 +36834,15 @@
     "bondsGroupId": 10309,
     "id": 10309049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1030913,
+    "description": "「穂波和心羽」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10309,
+    "id": 10309050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -36702,6 +36936,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和心羽」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10309,
+    "id": 10309061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和心羽」心愿碎片",
     "rank": 56,
@@ -36789,6 +37032,15 @@
     "bondsGroupId": 10309,
     "id": 10309071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1030918,
+    "description": "「穂波和心羽」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10309,
+    "id": 10309072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -40275,6 +40527,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1031502,
+    "description": "「穂波和宁宁」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10315,
+    "id": 10315005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1031503,
     "description": "「穂波和宁宁」初始称号",
     "rank": 5,
@@ -40374,6 +40635,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和宁宁」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10315,
+    "id": 10315017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和宁宁」心愿碎片",
     "rank": 16,
@@ -40461,6 +40731,15 @@
     "bondsGroupId": 10315,
     "id": 10315027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1031508,
+    "description": "「穂波和宁宁」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10315,
+    "id": 10315028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -40554,6 +40833,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和宁宁」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10315,
+    "id": 10315039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和宁宁」心愿碎片",
     "rank": 36,
@@ -40641,6 +40929,15 @@
     "bondsGroupId": 10315,
     "id": 10315049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1031513,
+    "description": "「穂波和宁宁」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10315,
+    "id": 10315050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -40734,6 +41031,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和宁宁」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10315,
+    "id": 10315061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和宁宁」心愿碎片",
     "rank": 56,
@@ -40821,6 +41127,15 @@
     "bondsGroupId": 10315,
     "id": 10315071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1031518,
+    "description": "「穂波和宁宁」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10315,
+    "id": 10315072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -43695,6 +44010,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1032002,
+    "description": "「穂波和瑞希」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10320,
+    "id": 10320005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1032003,
     "description": "「穂波和瑞希」初始称号",
     "rank": 5,
@@ -43794,6 +44118,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和瑞希」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10320,
+    "id": 10320017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和瑞希」心愿碎片",
     "rank": 16,
@@ -43881,6 +44214,15 @@
     "bondsGroupId": 10320,
     "id": 10320027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1032008,
+    "description": "「穂波和瑞希」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10320,
+    "id": 10320028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -43974,6 +44316,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和瑞希」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10320,
+    "id": 10320039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和瑞希」心愿碎片",
     "rank": 36,
@@ -44061,6 +44412,15 @@
     "bondsGroupId": 10320,
     "id": 10320049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1032013,
+    "description": "「穂波和瑞希」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10320,
+    "id": 10320050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -44154,6 +44514,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「穂波和瑞希」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10320,
+    "id": 10320061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「穂波和瑞希」心愿碎片",
     "rank": 56,
@@ -44241,6 +44610,15 @@
     "bondsGroupId": 10320,
     "id": 10320071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1032018,
+    "description": "「穂波和瑞希」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10320,
+    "id": 10320072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -69282,6 +69660,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1051502,
+    "description": "「实乃理和宁宁」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10515,
+    "id": 10515005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1051503,
     "description": "「实乃理和宁宁」初始称号",
     "rank": 5,
@@ -69381,6 +69768,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「实乃理和宁宁」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10515,
+    "id": 10515017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「实乃理和宁宁」心愿碎片",
     "rank": 16,
@@ -69468,6 +69864,15 @@
     "bondsGroupId": 10515,
     "id": 10515027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1051508,
+    "description": "「实乃理和宁宁」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10515,
+    "id": 10515028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -69561,6 +69966,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「实乃理和宁宁」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10515,
+    "id": 10515039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「实乃理和宁宁」心愿碎片",
     "rank": 36,
@@ -69648,6 +70062,15 @@
     "bondsGroupId": 10515,
     "id": 10515049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1051513,
+    "description": "「实乃理和宁宁」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10515,
+    "id": 10515050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -69741,6 +70164,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「实乃理和宁宁」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10515,
+    "id": 10515061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「实乃理和宁宁」心愿碎片",
     "rank": 56,
@@ -69828,6 +70260,15 @@
     "bondsGroupId": 10515,
     "id": 10515071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1051518,
+    "description": "「实乃理和宁宁」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10515,
+    "id": 10515072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -88866,6 +89307,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1062402,
+    "description": "「遥和流歌」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10624,
+    "id": 10624005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1062403,
     "description": "「遥和流歌」初始称号",
     "rank": 5,
@@ -88965,6 +89415,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「遥和流歌」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10624,
+    "id": 10624017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「遥和流歌」心愿碎片",
     "rank": 16,
@@ -89052,6 +89511,15 @@
     "bondsGroupId": 10624,
     "id": 10624027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1062408,
+    "description": "「遥和流歌」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10624,
+    "id": 10624028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -89145,6 +89613,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「遥和流歌」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10624,
+    "id": 10624039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「遥和流歌」心愿碎片",
     "rank": 36,
@@ -89232,6 +89709,15 @@
     "bondsGroupId": 10624,
     "id": 10624049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1062413,
+    "description": "「遥和流歌」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10624,
+    "id": 10624050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -89325,6 +89811,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「遥和流歌」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10624,
+    "id": 10624061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「遥和流歌」心愿碎片",
     "rank": 56,
@@ -89412,6 +89907,15 @@
     "bondsGroupId": 10624,
     "id": 10624071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1062418,
+    "description": "「遥和流歌」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10624,
+    "id": 10624072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -96228,6 +96732,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1071602,
+    "description": "「爱莉和类」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10716,
+    "id": 10716005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1071603,
     "description": "「爱莉和类」初始称号",
     "rank": 5,
@@ -96327,6 +96840,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和类」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10716,
+    "id": 10716017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和类」心愿碎片",
     "rank": 16,
@@ -96414,6 +96936,15 @@
     "bondsGroupId": 10716,
     "id": 10716027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071608,
+    "description": "「爱莉和类」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10716,
+    "id": 10716028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -96507,6 +97038,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和类」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10716,
+    "id": 10716039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和类」心愿碎片",
     "rank": 36,
@@ -96594,6 +97134,15 @@
     "bondsGroupId": 10716,
     "id": 10716049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071613,
+    "description": "「爱莉和类」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10716,
+    "id": 10716050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -96687,6 +97236,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和类」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10716,
+    "id": 10716061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和类」心愿碎片",
     "rank": 56,
@@ -96774,6 +97332,15 @@
     "bondsGroupId": 10716,
     "id": 10716071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071618,
+    "description": "「爱莉和类」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10716,
+    "id": 10716072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -97641,6 +98208,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1071802,
+    "description": "「爱莉和真冬」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10718,
+    "id": 10718005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1071803,
     "description": "「爱莉和真冬」初始称号",
     "rank": 5,
@@ -97740,6 +98316,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和真冬」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10718,
+    "id": 10718017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和真冬」心愿碎片",
     "rank": 16,
@@ -97827,6 +98412,15 @@
     "bondsGroupId": 10718,
     "id": 10718027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071808,
+    "description": "「爱莉和真冬」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10718,
+    "id": 10718028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -97920,6 +98514,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和真冬」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10718,
+    "id": 10718039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和真冬」心愿碎片",
     "rank": 36,
@@ -98007,6 +98610,15 @@
     "bondsGroupId": 10718,
     "id": 10718049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071813,
+    "description": "「爱莉和真冬」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10718,
+    "id": 10718050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -98100,6 +98712,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「爱莉和真冬」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10718,
+    "id": 10718061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「爱莉和真冬」心愿碎片",
     "rank": 56,
@@ -98187,6 +98808,15 @@
     "bondsGroupId": 10718,
     "id": 10718071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1071818,
+    "description": "「爱莉和真冬」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10718,
+    "id": 10718072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -108360,6 +108990,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1081602,
+    "description": "「雫和类」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10816,
+    "id": 10816005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1081603,
     "description": "「雫和类」初始称号",
     "rank": 5,
@@ -108459,6 +109098,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和类」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10816,
+    "id": 10816017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和类」心愿碎片",
     "rank": 16,
@@ -108546,6 +109194,15 @@
     "bondsGroupId": 10816,
     "id": 10816027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1081608,
+    "description": "「雫和类」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10816,
+    "id": 10816028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -108639,6 +109296,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和类」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10816,
+    "id": 10816039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和类」心愿碎片",
     "rank": 36,
@@ -108726,6 +109392,15 @@
     "bondsGroupId": 10816,
     "id": 10816049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1081613,
+    "description": "「雫和类」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10816,
+    "id": 10816050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -108819,6 +109494,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和类」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10816,
+    "id": 10816061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和类」心愿碎片",
     "rank": 56,
@@ -108906,6 +109590,15 @@
     "bondsGroupId": 10816,
     "id": 10816071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1081618,
+    "description": "「雫和类」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10816,
+    "id": 10816072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -114381,6 +115074,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1082502,
+    "description": "「雫和MEIKO」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 10825,
+    "id": 10825005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1082503,
     "description": "「雫和MEIKO」初始称号",
     "rank": 5,
@@ -114480,6 +115182,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和MEIKO」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 10825,
+    "id": 10825017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和MEIKO」心愿碎片",
     "rank": 16,
@@ -114567,6 +115278,15 @@
     "bondsGroupId": 10825,
     "id": 10825027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1082508,
+    "description": "「雫和MEIKO」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 10825,
+    "id": 10825028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -114660,6 +115380,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和MEIKO」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 10825,
+    "id": 10825039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和MEIKO」心愿碎片",
     "rank": 36,
@@ -114747,6 +115476,15 @@
     "bondsGroupId": 10825,
     "id": 10825049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1082513,
+    "description": "「雫和MEIKO」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 10825,
+    "id": 10825050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -114840,6 +115578,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「雫和MEIKO」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 10825,
+    "id": 10825061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「雫和MEIKO」心愿碎片",
     "rank": 56,
@@ -114927,6 +115674,15 @@
     "bondsGroupId": 10825,
     "id": 10825071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1082518,
+    "description": "「雫和MEIKO」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 10825,
+    "id": 10825072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -150552,6 +151308,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1121702,
+    "description": "「冬弥和奏」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 11217,
+    "id": 11217005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1121703,
     "description": "「冬弥和奏」初始称号",
     "rank": 5,
@@ -150651,6 +151416,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「冬弥和奏」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 11217,
+    "id": 11217017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「冬弥和奏」心愿碎片",
     "rank": 16,
@@ -150738,6 +151512,15 @@
     "bondsGroupId": 11217,
     "id": 11217027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1121708,
+    "description": "「冬弥和奏」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 11217,
+    "id": 11217028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -150831,6 +151614,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「冬弥和奏」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 11217,
+    "id": 11217039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「冬弥和奏」心愿碎片",
     "rank": 36,
@@ -150918,6 +151710,15 @@
     "bondsGroupId": 11217,
     "id": 11217049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1121713,
+    "description": "「冬弥和奏」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 11217,
+    "id": 11217050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -151011,6 +151812,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「冬弥和奏」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 11217,
+    "id": 11217061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「冬弥和奏」心愿碎片",
     "rank": 56,
@@ -151098,6 +151908,15 @@
     "bondsGroupId": 11217,
     "id": 11217071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1121718,
+    "description": "「冬弥和奏」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 11217,
+    "id": 11217072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -159912,6 +160731,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1131802,
+    "description": "「司和真冬」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 11318,
+    "id": 11318005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1131803,
     "description": "「司和真冬」初始称号",
     "rank": 5,
@@ -160011,6 +160839,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和真冬」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 11318,
+    "id": 11318017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和真冬」心愿碎片",
     "rank": 16,
@@ -160098,6 +160935,15 @@
     "bondsGroupId": 11318,
     "id": 11318027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1131808,
+    "description": "「司和真冬」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 11318,
+    "id": 11318028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -160191,6 +161037,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和真冬」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 11318,
+    "id": 11318039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和真冬」心愿碎片",
     "rank": 36,
@@ -160278,6 +161133,15 @@
     "bondsGroupId": 11318,
     "id": 11318049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1131813,
+    "description": "「司和真冬」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 11318,
+    "id": 11318050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -160371,6 +161235,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和真冬」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 11318,
+    "id": 11318061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和真冬」心愿碎片",
     "rank": 56,
@@ -160458,6 +161331,15 @@
     "bondsGroupId": 11318,
     "id": 11318071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1131818,
+    "description": "「司和真冬」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 11318,
+    "id": 11318072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -164601,6 +165483,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1132502,
+    "description": "「司和MEIKO」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 11325,
+    "id": 11325005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1132503,
     "description": "「司和MEIKO」初始称号",
     "rank": 5,
@@ -164700,6 +165591,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和MEIKO」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 11325,
+    "id": 11325017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和MEIKO」心愿碎片",
     "rank": 16,
@@ -164787,6 +165687,15 @@
     "bondsGroupId": 11325,
     "id": 11325027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1132508,
+    "description": "「司和MEIKO」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 11325,
+    "id": 11325028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -164880,6 +165789,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和MEIKO」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 11325,
+    "id": 11325039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和MEIKO」心愿碎片",
     "rank": 36,
@@ -164967,6 +165885,15 @@
     "bondsGroupId": 11325,
     "id": 11325049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1132513,
+    "description": "「司和MEIKO」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 11325,
+    "id": 11325050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -165060,6 +165987,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「司和MEIKO」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 11325,
+    "id": 11325061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「司和MEIKO」心愿碎片",
     "rank": 56,
@@ -165147,6 +166083,15 @@
     "bondsGroupId": 11325,
     "id": 11325071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1132518,
+    "description": "「司和MEIKO」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 11325,
+    "id": 11325072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {
@@ -203436,6 +204381,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": 1192602,
+    "description": "「绘名和KAITO」称号文本1",
+    "rank": 5,
+    "bondsGroupId": 11926,
+    "id": 11926005,
+    "seq": 5,
+    "bondsRewardType": "resource"
+  },
+  {
     "resourceBoxId": 1192603,
     "description": "「绘名和KAITO」初始称号",
     "rank": 5,
@@ -203535,6 +204489,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「绘名和KAITO」演出互动语音1",
+    "rank": 16,
+    "bondsGroupId": 11926,
+    "id": 11926017,
+    "seq": 17,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「绘名和KAITO」心愿碎片",
     "rank": 16,
@@ -203622,6 +204585,15 @@
     "bondsGroupId": 11926,
     "id": 11926027,
     "seq": 27,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1192608,
+    "description": "「绘名和KAITO」称号文本２",
+    "rank": 26,
+    "bondsGroupId": 11926,
+    "id": 11926028,
+    "seq": 28,
     "bondsRewardType": "resource"
   },
   {
@@ -203715,6 +204687,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「绘名和KAITO」演出互动语音2",
+    "rank": 36,
+    "bondsGroupId": 11926,
+    "id": 11926039,
+    "seq": 39,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「绘名和KAITO」心愿碎片",
     "rank": 36,
@@ -203802,6 +204783,15 @@
     "bondsGroupId": 11926,
     "id": 11926049,
     "seq": 49,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1192613,
+    "description": "「绘名和KAITO」称号文本3",
+    "rank": 46,
+    "bondsGroupId": 11926,
+    "id": 11926050,
+    "seq": 50,
     "bondsRewardType": "resource"
   },
   {
@@ -203895,6 +204885,15 @@
     "bondsRewardType": "resource"
   },
   {
+    "resourceBoxId": null,
+    "description": "「绘名和KAITO」演出互动语音3",
+    "rank": 56,
+    "bondsGroupId": 11926,
+    "id": 11926061,
+    "seq": 61,
+    "bondsRewardType": "cut_in_voice"
+  },
+  {
     "resourceBoxId": 2,
     "description": "「绘名和KAITO」心愿碎片",
     "rank": 56,
@@ -203982,6 +204981,15 @@
     "bondsGroupId": 11926,
     "id": 11926071,
     "seq": 71,
+    "bondsRewardType": "resource"
+  },
+  {
+    "resourceBoxId": 1192618,
+    "description": "「绘名和KAITO」牵绊印章",
+    "rank": 66,
+    "bondsGroupId": 11926,
+    "id": 11926072,
+    "seq": 72,
     "bondsRewardType": "resource"
   },
   {

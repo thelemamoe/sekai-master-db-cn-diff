@@ -528,6 +528,30 @@
     "description": "将天马咲希和日野森雫的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1020901,
+    "seq": 10209010,
+    "bondsGroupId": 10209,
+    "assetbundleName": "honorname_0209_01",
+    "name": "海边的初次见面",
+    "description": "将天马咲希和小豆泽心羽的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1020902,
+    "seq": 10209020,
+    "bondsGroupId": 10209,
+    "assetbundleName": "honorname_0209_02",
+    "name": "曾完全相反的两人",
+    "description": "将天马咲希和小豆泽心羽的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1020903,
+    "seq": 10209030,
+    "bondsGroupId": 10209,
+    "assetbundleName": "honorname_0209_03",
+    "name": "友情之地菲尼乐园",
+    "description": "将天马咲希和小豆泽心羽的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1021201,
     "seq": 10212010,
     "bondsGroupId": 10212,
@@ -598,6 +622,30 @@
     "assetbundleName": "honorname_0214_03",
     "name": "有别人的支持才会有今天",
     "description": "将天马咲希和凤笑梦的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1021701,
+    "seq": 10217010,
+    "bondsGroupId": 10217,
+    "assetbundleName": "honorname_0217_01",
+    "name": "行动派与居家派",
+    "description": "将天马咲希和宵崎奏的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1021702,
+    "seq": 10217020,
+    "bondsGroupId": 10217,
+    "assetbundleName": "honorname_0217_02",
+    "name": "为了拯救，为了理解",
+    "description": "将天马咲希和宵崎奏的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1021703,
+    "seq": 10217030,
+    "bondsGroupId": 10217,
+    "assetbundleName": "honorname_0217_03",
+    "name": "两人一起找到的闪耀",
+    "description": "将天马咲希和宵崎奏的角色牵绊等级提升至46级。"
   },
   {
     "id": 1022001,
@@ -720,6 +768,30 @@
     "description": "将天马咲希和巡音流歌的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1022501,
+    "seq": 10225010,
+    "bondsGroupId": 10225,
+    "assetbundleName": "honorname_0225_01",
+    "name": "表情很不错嘛",
+    "description": "将天马咲希和MEIKO的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1022502,
+    "seq": 10225020,
+    "bondsGroupId": 10225,
+    "assetbundleName": "honorname_0225_02",
+    "name": "将他人的心愿表达出来",
+    "description": "将天马咲希和MEIKO的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1022503,
+    "seq": 10225030,
+    "bondsGroupId": 10225,
+    "assetbundleName": "honorname_0225_03",
+    "name": "将永不退让的心愿怀揣于心",
+    "description": "将天马咲希和MEIKO的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1022601,
     "seq": 10226010,
     "bondsGroupId": 10226,
@@ -840,6 +912,30 @@
     "description": "将望月穗波和日野森雫的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1030901,
+    "seq": 10309010,
+    "bondsGroupId": 10309,
+    "assetbundleName": "honorname_0309_01",
+    "name": "回忆中的海滨夏令营",
+    "description": "将望月穂波和小豆泽心羽的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1030902,
+    "seq": 10309020,
+    "bondsGroupId": 10309,
+    "assetbundleName": "honorname_0309_02",
+    "name": "需要的是自信",
+    "description": "将望月穂波和小豆泽心羽的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1030903,
+    "seq": 10309030,
+    "bondsGroupId": 10309,
+    "assetbundleName": "honorname_0309_03",
+    "name": "敢于面对的勇气",
+    "description": "将望月穂波和小豆泽心羽的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1031301,
     "seq": 10313010,
     "bondsGroupId": 10313,
@@ -886,6 +982,30 @@
     "assetbundleName": "honorname_0314_03",
     "name": "再也不孤单了！",
     "description": "将望月穗波和凤笑梦的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1031501,
+    "seq": 10315010,
+    "bondsGroupId": 10315,
+    "assetbundleName": "honorname_0315_01",
+    "name": "一起点亮芳香的烛火",
+    "description": "将望月穂波和草薙宁宁的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1031502,
+    "seq": 10315020,
+    "bondsGroupId": 10315,
+    "assetbundleName": "honorname_0315_02",
+    "name": "把当时那份感动传递出去",
+    "description": "将望月穂波和草薙宁宁的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1031503,
+    "seq": 10315030,
+    "bondsGroupId": 10315,
+    "assetbundleName": "honorname_0315_03",
+    "name": "倾尽全力的勇气",
+    "description": "将望月穂波和草薙宁宁的角色牵绊等级提升至46级。"
   },
   {
     "id": 1031701,
@@ -958,6 +1078,30 @@
     "assetbundleName": "honorname_0319_03",
     "name": "画一下我的鳄鱼",
     "description": "将望月穗波和东云绘名的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1032001,
+    "seq": 10320010,
+    "bondsGroupId": 10320,
+    "assetbundleName": "honorname_0320_01",
+    "name": "流言絮絮",
+    "description": "将望月穂波和晓山瑞希的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1032002,
+    "seq": 10320020,
+    "bondsGroupId": 10320,
+    "assetbundleName": "honorname_0320_02",
+    "name": "暖心的多管闲事",
+    "description": "将望月穂波和晓山瑞希的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1032003,
+    "seq": 10320030,
+    "bondsGroupId": 10320,
+    "assetbundleName": "honorname_0320_03",
+    "name": "温柔细腻与体贴",
+    "description": "将望月穂波和晓山瑞希的角色牵绊等级提升至46级。"
   },
   {
     "id": 1032101,
@@ -1512,6 +1656,30 @@
     "description": "将花里实乃理和天马司的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1051501,
+    "seq": 10515010,
+    "bondsGroupId": 10515,
+    "assetbundleName": "honorname_0515_01",
+    "name": "舞台上萌生的友情",
+    "description": "将花里实乃理和草薙宁宁的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1051502,
+    "seq": 10515020,
+    "bondsGroupId": 10515,
+    "assetbundleName": "honorname_0515_02",
+    "name": "追逐憧憬之人",
+    "description": "将花里实乃理和草薙宁宁的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1051503,
+    "seq": 10515030,
+    "bondsGroupId": 10515,
+    "assetbundleName": "honorname_0515_03",
+    "name": "鲜花飞舞的魔法演出",
+    "description": "将花里实乃理和草薙宁宁的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1051701,
     "seq": 10517010,
     "bondsGroupId": 10517,
@@ -1872,6 +2040,30 @@
     "description": "将桐谷遥和镜音连的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1062401,
+    "seq": 10624010,
+    "bondsGroupId": 10624,
+    "assetbundleName": "honorname_0624_01",
+    "name": "可靠之人和调皮鬼",
+    "description": "将桐谷遥和巡音流歌的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1062402,
+    "seq": 10624020,
+    "bondsGroupId": 10624,
+    "assetbundleName": "honorname_0624_02",
+    "name": "引领前行的偶像前辈",
+    "description": "将桐谷遥和巡音流歌的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1062403,
+    "seq": 10624030,
+    "bondsGroupId": 10624,
+    "assetbundleName": "honorname_0624_03",
+    "name": "成为永不消失的光芒",
+    "description": "将桐谷遥和巡音流歌的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1062501,
     "seq": 10625010,
     "bondsGroupId": 10625,
@@ -2040,6 +2232,30 @@
     "description": "将桃井爱莉和凤笑梦的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1071601,
+    "seq": 10716010,
+    "bondsGroupId": 10716,
+    "assetbundleName": "honorname_0716_01",
+    "name": "正常人与怪人",
+    "description": "将桃井爱莉和神代类的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1071602,
+    "seq": 10716020,
+    "bondsGroupId": 10716,
+    "assetbundleName": "honorname_0716_02",
+    "name": "在危机时刻出现的救星",
+    "description": "将桃井爱莉和神代类的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1071603,
+    "seq": 10716030,
+    "bondsGroupId": 10716,
+    "assetbundleName": "honorname_0716_03",
+    "name": "为朋友着想",
+    "description": "将桃井爱莉和神代类的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1071701,
     "seq": 10717010,
     "bondsGroupId": 10717,
@@ -2062,6 +2278,30 @@
     "assetbundleName": "honorname_0717_03",
     "name": "用这双手倾注情感",
     "description": "将桃井爱莉和宵崎奏的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1071801,
+    "seq": 10718010,
+    "bondsGroupId": 10718,
+    "assetbundleName": "honorname_0718_01",
+    "name": "超群的领导能力",
+    "description": "将桃井爱莉和朝比奈真冬的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1071802,
+    "seq": 10718020,
+    "bondsGroupId": 10718,
+    "assetbundleName": "honorname_0718_02",
+    "name": "受学妹们爱戴",
+    "description": "将桃井爱莉和朝比奈真冬的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1071803,
+    "seq": 10718030,
+    "bondsGroupId": 10718,
+    "assetbundleName": "honorname_0718_03",
+    "name": "以理想的自己",
+    "description": "将桃井爱莉和朝比奈真冬的角色牵绊等级提升至46级。"
   },
   {
     "id": 1071901,
@@ -2280,6 +2520,30 @@
     "description": "将日野森雫和天马司的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1081601,
+    "seq": 10816010,
+    "bondsGroupId": 10816,
+    "assetbundleName": "honorname_0816_01",
+    "name": "机器盲与机械",
+    "description": "将日野森雫和神代类的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1081602,
+    "seq": 10816020,
+    "bondsGroupId": 10816,
+    "assetbundleName": "honorname_0816_02",
+    "name": "充满回忆的合影",
+    "description": "将日野森雫和神代类的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1081603,
+    "seq": 10816030,
+    "bondsGroupId": 10816,
+    "assetbundleName": "honorname_0816_03",
+    "name": "雪花飞舞的华美百鬼夜行",
+    "description": "将日野森雫和神代类的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1081801,
     "seq": 10818010,
     "bondsGroupId": 10818,
@@ -2422,6 +2686,30 @@
     "assetbundleName": "honorname_0824_03",
     "name": "用最真实的颜色",
     "description": "将日野森雫和巡音流歌的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1082501,
+    "seq": 10825010,
+    "bondsGroupId": 10825,
+    "assetbundleName": "honorname_0825_01",
+    "name": "体贴入微的大姐姐",
+    "description": "将日野森雫和MEIKO的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1082502,
+    "seq": 10825020,
+    "bondsGroupId": 10825,
+    "assetbundleName": "honorname_0825_02",
+    "name": "尽全力为你加油！",
+    "description": "将日野森雫和MEIKO的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1082503,
+    "seq": 10825030,
+    "bondsGroupId": 10825,
+    "assetbundleName": "honorname_0825_03",
+    "name": "见证线的另一端",
+    "description": "将日野森雫和MEIKO的角色牵绊等级提升至46级。"
   },
   {
     "id": 1082601,
@@ -3360,6 +3648,30 @@
     "description": "将青柳冬弥和神代类的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1121701,
+    "seq": 11217010,
+    "bondsGroupId": 11217,
+    "assetbundleName": "honorname_1217_01",
+    "name": "乐感出众",
+    "description": "将青柳冬弥和宵崎奏的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1121702,
+    "seq": 11217020,
+    "bondsGroupId": 11217,
+    "assetbundleName": "honorname_1217_02",
+    "name": "不擅长运动",
+    "description": "将青柳冬弥和宵崎奏的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1121703,
+    "seq": 11217030,
+    "bondsGroupId": 11217,
+    "assetbundleName": "honorname_1217_03",
+    "name": "奏响美妙乐音时的喜悦",
+    "description": "将青柳冬弥和宵崎奏的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1122001,
     "seq": 11220010,
     "bondsGroupId": 11220,
@@ -3600,6 +3912,30 @@
     "description": "将天马司和神代类的角色牵绊等级提升至46级。"
   },
   {
+    "id": 1131801,
+    "seq": 11318010,
+    "bondsGroupId": 11318,
+    "assetbundleName": "honorname_1318_01",
+    "name": "学校里的名人",
+    "description": "将天马司和朝比奈真冬的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1131802,
+    "seq": 11318020,
+    "bondsGroupId": 11318,
+    "assetbundleName": "honorname_1318_02",
+    "name": "源于家人",
+    "description": "将天马司和朝比奈真冬的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1131803,
+    "seq": 11318030,
+    "bondsGroupId": 11318,
+    "assetbundleName": "honorname_1318_03",
+    "name": "诞生「世界」的心愿",
+    "description": "将天马司和朝比奈真冬的角色牵绊等级提升至46级。"
+  },
+  {
     "id": 1132001,
     "seq": 11320010,
     "bondsGroupId": 11320,
@@ -3694,6 +4030,30 @@
     "assetbundleName": "honorname_1324_03",
     "name": "睡觉时要保暖",
     "description": "将天马司和巡音流歌的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1132501,
+    "seq": 11325010,
+    "bondsGroupId": 11325,
+    "assetbundleName": "honorname_1325_01",
+    "name": "热情就是力量",
+    "description": "将天马司和MEIKO的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1132502,
+    "seq": 11325020,
+    "bondsGroupId": 11325,
+    "assetbundleName": "honorname_1325_02",
+    "name": "立功的建议！",
+    "description": "将天马司和MEIKO的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1132503,
+    "seq": 11325030,
+    "bondsGroupId": 11325,
+    "assetbundleName": "honorname_1325_03",
+    "name": "以你为主角的故事",
+    "description": "将天马司和MEIKO的角色牵绊等级提升至46级。"
   },
   {
     "id": 1132601,
@@ -4036,7 +4396,7 @@
     "seq": 11526010,
     "bondsGroupId": 11526,
     "assetbundleName": "honorname_1526_01",
-    "name": "Wonderlands×Showtime的理性",
+    "name": "WS的理性",
     "description": "将草薙宁宁和KAITO的角色牵绊等级提升至5级。"
   },
   {
@@ -4726,6 +5086,30 @@
     "assetbundleName": "honorname_1925_03",
     "name": "选择默默守护这条路",
     "description": "将东云绘名和MEIKO的角色牵绊等级提升至46级。"
+  },
+  {
+    "id": 1192601,
+    "seq": 11926010,
+    "bondsGroupId": 11926,
+    "assetbundleName": "honorname_1926_01",
+    "name": "心直口快",
+    "description": "将东云绘名和KAITO的角色牵绊等级提升至5级。"
+  },
+  {
+    "id": 1192602,
+    "seq": 11926020,
+    "bondsGroupId": 11926,
+    "assetbundleName": "honorname_1926_02",
+    "name": "不善表达的温柔",
+    "description": "将东云绘名和KAITO的角色牵绊等级提升至26级。"
+  },
+  {
+    "id": 1192603,
+    "seq": 11926030,
+    "bondsGroupId": 11926,
+    "assetbundleName": "honorname_1926_03",
+    "name": "将所愿坚持到底",
+    "description": "将东云绘名和KAITO的角色牵绊等级提升至46级。"
   },
   {
     "id": 1202101,
@@ -10308,7 +10692,7 @@
     "seq": 12226002,
     "bondsGroupId": 12226,
     "assetbundleName": "honorname_2226_default_2622",
-    "name": "铃&KAITO粉丝",
+    "name": "KAITO&铃粉丝",
     "description": "将镜音铃和KAITO的角色牵绊等级提升至5级。"
   },
   {

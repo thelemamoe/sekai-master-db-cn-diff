@@ -1,11 +1,11 @@
 {
   "systemProfile": "production",
-  "appVersion": "5.2.2",
+  "appVersion": "6.4.1",
   "multiPlayVersion": "miku",
-  "dataVersion": "5.2.2.13",
-  "assetVersion": "5.2.2",
-  "appHash": "4ca841be-5890-6c8e-930d-eb172f8993c3",
-  "assetHash": null,
+  "dataVersion": "6.4.1.11",
+  "assetVersion": "6.4.1.0",
+  "appHash": "d67a688b-ff78-4300-bfc5-2120c000d75d",
+  "assetHash": "",
   "appVersionStatus": "available",
-  "cdnVersion": 108
+  "cdnVersion": 190
 }

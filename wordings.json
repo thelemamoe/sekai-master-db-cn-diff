@@ -84,6 +84,10 @@
     "value": "收藏礼盒说明"
   },
   {
+    "wordingKey": "COLORFUL_PASS_V2_FINALE_CHAPTER_COMPENSATION",
+    "value": "此为针对举办连接世界活动“终章”期间，更新缤纷月卡自动演出上限的相应补偿。"
+  },
+  {
     "wordingKey": "CONNECT_LIVE_TICKET_COUNT_OVERFLOW_WARN_MESSAGE",
     "value": "准备购买的公演门票数量超过了连线演唱会的公演次数。\n*多余的公演门票无法用于\n其他连线演唱会，\n并且无法退回、取消或退款。\n\n是否确定购买公演门票？"
   },
@@ -133,7 +137,7 @@
   },
   {
     "wordingKey": "DIALOG_TITLE_NEWLY_WRITTEN_MUSIC_DETAIL_INFO",
-    "value": "「世界」歌曲"
+    "value": "「世界」活动歌曲"
   },
   {
     "wordingKey": "DIALOG_TITLE_VIRTUAL_SHOP_TIME_OVER",
@@ -236,6 +240,30 @@
     "value": "×{0}"
   },
   {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER_NEW_ARRIVAL",
+    "value": "{0} 更新"
+  },
+  {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER_NEW_ARRIVAL_LATEST",
+    "value": "{0} 新作公开！"
+  },
+  {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_PAGE_COUNT",
+    "value": "{0}\/{1}"
+  },
+  {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_PERIOD_END_AT",
+    "value": "{0}为止"
+  },
+  {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_SUBMIT_PERIOD",
+    "value": "{0}～{1}"
+  },
+  {
+    "wordingKey": "FORMAT_MYSEKAI_HOUSING_COMPETITION_SUBMIT_THEME",
+    "value": "主题《{0}》"
+  },
+  {
     "wordingKey": "FORMAT_MYSEKAI_PHOTO_ALBUM_PAGE_COUNT",
     "value": "{0}\/{1}"
   },
@@ -270,6 +298,14 @@
   {
     "wordingKey": "FORMAT_SEND_INVITATION_CHARACTER",
     "value": "{0} {1}"
+  },
+  {
+    "wordingKey": "FORMAT_UNTIL_FULL_RECOVERY",
+    "value": "距离完全恢复还有<color=#ff5599>{0}<\/color>"
+  },
+  {
+    "wordingKey": "FORMAT_UNTIL_RECOVERY",
+    "value": "距离下次恢复还有<color=#ff5599>{0}<\/color>"
   },
   {
     "wordingKey": "FRIEND_SHARE_PRESENT_SENTENCE",
@@ -449,7 +485,7 @@
   },
   {
     "wordingKey": "MSG_ACCESSORY_DEFAULT_HAIR",
-    "value": "此饰品为特定发型专用饰品，\n通过“[{0}]{1}”\n解锁发型后即可设置。"
+    "value": "此饰品为特定发型专属饰品，\n通过“[{0}]{1}”\n解锁发型后即可设置。"
   },
   {
     "wordingKey": "MSG_ADJUST_WITH_TAP",
@@ -577,7 +613,7 @@
   },
   {
     "wordingKey": "MSG_ALREADY_GET_BLUEPRINT",
-    "value": "这是已经获得的设计图。"
+    "value": "这是已经获得的设计图"
   },
   {
     "wordingKey": "MSG_ANDROID_RATING",
@@ -596,8 +632,24 @@
     "value": "<color=#ff5588>*需要将成员的专家等级提升到2级。<\/color>"
   },
   {
+    "wordingKey": "MSG_ANOTHER_COLORFUL_PASS_WEB_PAYMENT_PURCHASE_LOCK",
+    "value": "其他缤纷月卡处于等待结算状态。\n在完成或取消结算前无法购买。"
+  },
+  {
+    "wordingKey": "MSG_ANOTHER_COLORFUL_PASS_WEB_PAYMENT_REFLECTION_AWAITING",
+    "value": "已购买其他缤纷月卡。\n前往主界面\n可更新商品状态。"
+  },
+  {
     "wordingKey": "MSG_ANOTHER_COLOR_ACQUISITION_CONDITIONS_NL",
     "value": "提升“{0} {1}”的\n<color=#FF3366>专家等级<\/color>即可解锁\n其他颜色。"
+  },
+  {
+    "wordingKey": "MSG_ANOTHER_PRODUCT_WEB_PAYMENT_PURCHASE_LOCK",
+    "value": "对应礼包处于等待结算状态。\n在完成或取消结算前无法购买。"
+  },
+  {
+    "wordingKey": "MSG_ANOTHER_PRODUCT_WEB_PAYMENT_REFLECTION_AWAITING",
+    "value": "对应礼包处于等待更新状态，无法购买。\n前往主界面\n可更新商品状态。"
   },
   {
     "wordingKey": "MSG_ANOTHER_VICAL_RELEASE_CONDITION",
@@ -622,6 +674,10 @@
   {
     "wordingKey": "MSG_AREA_ITEM_EFFECT",
     "value": "设有副组合的成员，\n会自动选择提升表演数值较高的\n对应组合的区域道具获得加成效果。\n\n多个组合的区域道具加成效果\n不会在此基础上叠加。"
+  },
+  {
+    "wordingKey": "MSG_AREA_RELEASED_WITH_THUMBNAIL",
+    "value": "出现了新的「世界」。"
   },
   {
     "wordingKey": "MSG_AROUND_MB",
@@ -682,6 +738,10 @@
   {
     "wordingKey": "MSG_BILLING_REFUND_ERROR",
     "value": "因为应用市场正在执行退款操作，现在开始进行处理。"
+  },
+  {
+    "wordingKey": "MSG_BIRTHDAY_MISSION_TEXT",
+    "value": "累计收集\n{0}朵祝福之花。"
   },
   {
     "wordingKey": "MSG_BLOCKED_USER_CHAT",
@@ -768,8 +828,16 @@
     "value": "工具已损坏。"
   },
   {
+    "wordingKey": "MSG_BUNDLE_FIXTURE_BLUE_PRINT_BUY",
+    "value": "一次性购买所有尺寸"
+  },
+  {
     "wordingKey": "MSG_BUY_COMPLETE",
     "value": "已完成购买。"
+  },
+  {
+    "wordingKey": "MSG_CANT_COPY_CARD_SET",
+    "value": "没有位置可用于复制。\n*需要删除个人资料卡片。"
   },
   {
     "wordingKey": "MSG_CANVAS_BONUS_DIALOG_DESCRIPTION",
@@ -820,6 +888,10 @@
     "value": "{0}x{1}\n\n确定要领取此奖励吗？"
   },
   {
+    "wordingKey": "MSG_CHALLENGE_PLAY_DAY_REWARD_SELECT_CONFIRM_NO_COUNT",
+    "value": "{0}\n确定要领取此奖励吗？"
+  },
+  {
     "wordingKey": "MSG_CHALLENGE_PLAY_DAY_REWARD_SELECT_INFO",
     "value": "盖满{0}个印章后，可以从以下奖励中选择1件获得。"
   },
@@ -848,8 +920,20 @@
     "value": "已完成以下任务并领取了道具。"
   },
   {
+    "wordingKey": "MSG_CHARACTER_SELECTING_CAUTION",
+    "value": "*设置后所提供的角色将无法更改。"
+  },
+  {
+    "wordingKey": "MSG_CHARACTER_SELECTING_CONFIRM",
+    "value": "设置为这名角色。\n招募仅会提供所选择的角色。\n是否确定？"
+  },
+  {
     "wordingKey": "MSG_CHARACTER_SELECT_DESCRIPTION",
     "value": "请选择角色"
+  },
+  {
+    "wordingKey": "MSG_CHARACTER_SELECT_GACHA_DESCRIPTION",
+    "value": "请选择1名角色。\n招募仅会提供所选择的角色。"
   },
   {
     "wordingKey": "MSG_CHARA_MATERIAL_DROP",
@@ -904,8 +988,16 @@
     "value": "硬币可以在各个区域的商店里兑换各种各样的道具。可通过演出等方式获得。"
   },
   {
+    "wordingKey": "MSG_COLLABORATION_MUSIC_OUT_OF_TERM",
+    "value": "已超过歌曲的可游玩期限。"
+  },
+  {
+    "wordingKey": "MSG_COLLECTION_GACHA_RESALE_TIME_OVER",
+    "value": "购买时间已结束。"
+  },
+  {
     "wordingKey": "MSG_COLLECTION_GACHA_SPIN_CONFIRM",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n打开<color=#FF5599>{2}个<\/color>\n{3}？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n打开<color=#FF5599>{2}次<\/color>\n{3}？"
   },
   {
     "wordingKey": "MSG_COLLECTION_OPEN_COUNT",
@@ -1005,19 +1097,19 @@
   },
   {
     "wordingKey": "MSG_COMMUNITY_REPORT_HARASSMENT_OF_CHARACTER",
-    "value": "对角色或组合进行骚扰或发表攻击性言论"
+    "value": "对角色或组合进行骚扰或发表实施攻击性言论和行为"
   },
   {
     "wordingKey": "MSG_COMMUNITY_REPORT_HARASSMENT_OF_OTHERS",
-    "value": "对他人进行骚扰或发表攻击性言论"
+    "value": "对他人进行骚扰或发表实施攻击性言论和行为"
   },
   {
     "wordingKey": "MSG_COMMUNITY_REPORT_HARASSMENT_OF_SELF",
-    "value": "对自己进行骚扰或发表攻击性言论"
+    "value": "对自己进行骚扰或发表实施攻击性言论和行为"
   },
   {
     "wordingKey": "MSG_COMMUNITY_REPORT_OBSCENE_REMARKS",
-    "value": "发表色情、低俗等相关言论"
+    "value": "发表实施色情、低俗的言论和行为"
   },
   {
     "wordingKey": "MSG_COMMUNITY_REPORT_OTHER",
@@ -1276,6 +1368,10 @@
     "value": "「世界」月卡已过期，\n无法转换这么多数量。\n请重新选择。"
   },
   {
+    "wordingKey": "MSG_COPY_CARD_CONFIRMATION",
+    "value": "是否复制\n已选中的个人资料卡片\n并创建在个人资料{0}上？"
+  },
+  {
     "wordingKey": "MSG_COPY_COMPLETE_COMPETITION_NUMBER",
     "value": "已复制发布NO.。"
   },
@@ -1312,12 +1408,24 @@
     "value": "所持物品可容纳的数量已达到上限。"
   },
   {
+    "wordingKey": "MSG_CRAFT_TERM_LIMIT_DIALOG_BODY",
+    "value": "由于活动已结束，\n无法制作。"
+  },
+  {
     "wordingKey": "MSG_CREATE_COMPETITION_PHOTO",
     "value": "正在拍照……"
   },
   {
+    "wordingKey": "MSG_CREATE_CUSTOM_ROOM_TITLE",
+    "value": "创建自定义房间"
+  },
+  {
     "wordingKey": "MSG_CREATE_PRIVATE_ROOM",
     "value": "创建“{0}”\n的私人房间。"
+  },
+  {
+    "wordingKey": "MSG_CREATE_PRIVATE_ROOM_TITLE",
+    "value": "创建私人房间"
   },
   {
     "wordingKey": "MSG_CREATOR_NAME",
@@ -1344,12 +1452,24 @@
     "value": "购买失败。\n请稍等片刻后再次购买。"
   },
   {
+    "wordingKey": "MSG_CS_BAN",
+    "value": "由于需要调查您的玩家数据，\n需要暂时封禁您的相关数据。"
+  },
+  {
+    "wordingKey": "MSG_CUSOM_ROOM_CREATE_DISCRIPTION",
+    "value": "在已设置规则的专用房间演出"
+  },
+  {
     "wordingKey": "MSG_CUSTOMPROFILE_HONOR_EMPTY",
     "value": "暂无可显示的称号。"
   },
   {
     "wordingKey": "MSG_CUSTOM_PROFILE_COLLECTION_ALERT",
     "value": "若选择的收藏持有数量变为0，\n则无法在同一套装中继续使用。\n\n*如果删除收藏图层，\n根据删除的张数会恢复收藏持有数量。\n*使用数量会以套装中的总数来计算。"
+  },
+  {
+    "wordingKey": "MSG_CUSTOM_PROFILE_COLLECTION_SHORTAGE",
+    "value": "以下收藏不足，\n无法复制。"
   },
   {
     "wordingKey": "MSG_CUSTOM_PROFILE_PARTS_VISUAL_SELECT",
@@ -1440,6 +1560,10 @@
     "value": "支付完毕后商店画面会显示商品。\n显示商品可能需要一定时间。"
   },
   {
+    "wordingKey": "MSG_DIFFICULTY_SELECTION_ERROR",
+    "value": "由于未设置可选择的难度，无法创建房间。"
+  },
+  {
     "wordingKey": "MSG_DISCONNECT_LEFT_ROOM",
     "value": "连接已中断，将返回主界面。"
   },
@@ -1498,6 +1622,10 @@
   {
     "wordingKey": "MSG_EDITABLE_MYLIST",
     "value": "添加喜欢的歌曲，\n打造属于自己的歌单。"
+  },
+  {
+    "wordingKey": "MSG_EMPTY_COLLECTION_GACHA_RESALE_BOX",
+    "value": "没有符合条件的收藏礼盒。"
   },
   {
     "wordingKey": "MSG_EMPTY_HISTORY",
@@ -1584,16 +1712,24 @@
     "value": "发生错误。将返回标题界面。"
   },
   {
+    "wordingKey": "MSG_EVENT_BREAK_BODY",
+    "value": "·游玩演出或在我的「世界」采集会使茶歇时间条上升。\n·根据演出时歌曲的长短以及采集时所获得的活动积分，茶歇时间条的增加幅度也会有所不同。\n·当茶歇时间条达到100%后将无法获得活动积分和徽章。\n·不进行演出和采集的时间每累计达到30分钟，茶歇时间条就会下降。\n\n<color=#ff3366>*自动演出和挑战演出不会使茶歇时间条上升，即便茶歇时间条达到100%也能获得活动积分和徽章。\n*详情请见“常见问题”。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_EVENT_BREAK_TITLE",
+    "value": "关于茶歇时间条"
+  },
+  {
     "wordingKey": "MSG_EVENT_INITIALIZE_ERROR",
     "value": "活动数据获取失败，\n或该活动已结束。"
   },
   {
     "wordingKey": "MSG_EVENT_LIVE_BOOST_EXCEPTION",
-    "value": "活动期间的消耗数量<color=#ff5599>最多可设置为{0}<\/color>。"
+    "value": "设置消耗的演出能量。"
   },
   {
     "wordingKey": "MSG_EVENT_MAINTENANCE_ON_GOING_DIALOG",
-    "value": "正在对活动进行维护，\n无法获得活动积分和活动徽章。\n\n\n*详情请见游戏内公告。\n*活动任务不受影响正常进行。"
+    "value": "正在对活动进行维护，无法获得活动积分和活动徽章。\n*详情请见公告。"
   },
   {
     "wordingKey": "MSG_EXCHANGED_LIVE_TICKET",
@@ -1633,6 +1769,10 @@
   },
   {
     "wordingKey": "MSG_EXCHANGE_MATERIAL",
+    "value": "用{0}兑换"
+  },
+  {
+    "wordingKey": "MSG_EXCHANGE_MEANS_FORMAT",
     "value": "用{0}兑换"
   },
   {
@@ -1680,6 +1820,14 @@
     "value": "EX任务 第{0}次"
   },
   {
+    "wordingKey": "MSG_FAVORITE_CHARACTER_GACHA_CAUTION",
+    "value": "<color=#ff3366>*仅会出现所选择角色的成员。\n各成员的抽取概率在选择角色后确定。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_FAVORITE_CHARACTER_SELECT_CANCEL",
+    "value": "角色尚未确定。\n要设置完所提供的角色\n才可以进行\n{0}。\n是否稍后再设置角色？"
+  },
+  {
     "wordingKey": "MSG_FAVORITE_COMMENT_INFORMATION",
     "value": "<color=#f7a>{0}<\/color>与其他{1}人推荐"
   },
@@ -1694,6 +1842,10 @@
   {
     "wordingKey": "MSG_FEEDBACK_THANKS",
     "value": "非常感谢您的宝贵意见。\n今后也请您多多支持《初音未来：缤纷舞台》。"
+  },
+  {
+    "wordingKey": "MSG_FINALE_SUPPORT_DECK_RESET",
+    "value": "是否重置支援组合？"
   },
   {
     "wordingKey": "MSG_FINAL_CHARA_TICKET_CONFIRM",
@@ -1841,7 +1993,7 @@
   },
   {
     "wordingKey": "MSG_GACHA_BEGINNER_ZH_PAID_JEWEL_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>1张<\/color>“{3}”，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>1张<\/color>“{3}”，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”？"
   },
   {
     "wordingKey": "MSG_GACHA_BONUS_ITEM_DESCRIPTION",
@@ -1861,15 +2013,15 @@
   },
   {
     "wordingKey": "MSG_GACHA_CEIL_ZH_JEWEL_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”？"
   },
   {
     "wordingKey": "MSG_GACHA_CEIL_ZH_PAID_JEWEL_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”？"
   },
   {
     "wordingKey": "MSG_GACHA_CEIL_ZH_TICKET_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}\n购买<color=#FF5599>{2}张<\/color>“{3}”招募贴纸，\n并免费进行<color=#FF5599>{4}次<\/color>“{5}”？"
   },
   {
     "wordingKey": "MSG_GACHA_EXCHANGE_NUMBER_OF_PURCHASE",
@@ -1885,7 +2037,7 @@
   },
   {
     "wordingKey": "MSG_GACHA_NORMAL_ZH_TICKET_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}，\n并免费进行<color=#FF5599>{2}次<\/color>“{3}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}，\n并免费进行<color=#FF5599>{2}次<\/color>“{3}”？"
   },
   {
     "wordingKey": "MSG_GACHA_PAID_JEWEL_PRIORITY_USE",
@@ -1937,11 +2089,11 @@
   },
   {
     "wordingKey": "MSG_GACHA_ZH_JEWEL_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}，\n并免费进行<color=#FF5599>{2}次<\/color>“{3}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}，\n并免费进行<color=#FF5599>{2}次<\/color>“{3}”？"
   },
   {
     "wordingKey": "MSG_GACHA_ZH_PAID_JEWEL_SPIN",
-    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}购买“{2}”，\n并免费进行<color=#FF5599>{3}次<\/color>“{4}”招募？"
+    "value": "是否消耗<color=#FF5599>{1}个<\/color>{0}购买“{2}”，\n并免费进行<color=#FF5599>{3}次<\/color>“{4}”？"
   },
   {
     "wordingKey": "MSG_GATE_LEVEL_UP_INCREASE_VISITS",
@@ -1957,7 +2109,7 @@
   },
   {
     "wordingKey": "MSG_GET_GACHA_BONUS",
-    "value": "获得了招募积分。"
+    "value": "获得了招募积分的奖励。"
   },
   {
     "wordingKey": "MSG_GET_LIVE_MISSION_POINT",
@@ -2002,6 +2154,10 @@
   {
     "wordingKey": "MSG_GIVE_LIVE_BONUS",
     "value": "收到<color=#ff5599>{0}<\/color>赠送的\n演出能量×{1}。"
+  },
+  {
+    "wordingKey": "MSG_GOTO_HOUSING_COMPETITION_CONFIRM",
+    "value": "是否外出参观此作品？"
   },
   {
     "wordingKey": "MSG_HARVST_SITE_RELEASE_NEW_SITE",
@@ -2232,6 +2388,10 @@
     "value": "当前没有正在举办的演出任务。"
   },
   {
+    "wordingKey": "MSG_LIVE_PLAYER_INFO_SETTING",
+    "value": "演出中其他玩家显示"
+  },
+  {
     "wordingKey": "MSG_LIVE_RESULT_EVENT_MAINTENANCE",
     "value": "正在对活动进行维护，\n 中断自动演出。\n \n <color=#FF77AA>*中断前的演出成绩将正常得到统计。\n *无法获得维护后的活动积分和章节徽章。<\/color>"
   },
@@ -2246,6 +2406,10 @@
   {
     "wordingKey": "MSG_LOGINBONUS_RECEIVE",
     "value": "获得了<color=#ff5599>{0}<\/color> ！"
+  },
+  {
+    "wordingKey": "MSG_LOGIN_BAN",
+    "value": "由于确认到访问中的玩家数据存在违规行为，\n现已封禁您的相关数据。"
   },
   {
     "wordingKey": "MSG_LV_TEXT",
@@ -2316,6 +2480,10 @@
     "value": "匹配失败。({0})"
   },
   {
+    "wordingKey": "MSG_MATCHING_MYSEKAI_HOUSING_COMPETITION_SUBMIT",
+    "value": "正在搜索我的「世界」百景的发布内容……"
+  },
+  {
     "wordingKey": "MSG_MATCHING_NOW_DESCRIPTION",
     "value": "正在搜索房间……"
   },
@@ -2330,6 +2498,10 @@
   {
     "wordingKey": "MSG_MATERIAL_EXCHANGE_CONFIRM_BY_GACHA_CIEL",
     "value": "是否消耗<color=#FF5599>{1}<\/color>张{0}\n来兑换道具？"
+  },
+  {
+    "wordingKey": "MSG_MATERIAL_EXCHANGE_COST_SELECT_DIALOG",
+    "value": "请选择1种用来兑换的道具。"
   },
   {
     "wordingKey": "MSG_MATERIAL_POSSESSION",
@@ -2445,11 +2617,11 @@
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_LACK_POWER",
-    "value": "综合力不足。"
+    "value": "无法进入指定房间。"
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_LACK_POWER_WITH_ERROR_CODE",
-    "value": "综合力不足。({0})"
+    "value": "无法进入指定房间。({0})"
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_NOTFOUND",
@@ -2494,6 +2666,10 @@
   {
     "wordingKey": "MSG_MULTI_LIVE_RESULT_ADJUST_SCORE_BY_DISCONNECTED_USER",
     "value": "已排除连接中断玩家并调整了得分等级"
+  },
+  {
+    "wordingKey": "MSG_MULTI_MUSIC_SELECTING_OWNER",
+    "value": "房主正在选曲……请稍候。"
   },
   {
     "wordingKey": "MSG_MULTI_MUSIC_SELECTING_PLAYER",
@@ -2576,6 +2752,46 @@
     "value": "房间的面积扩大了。"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_ANNIVERSARY_PARTY_BEFORE_TERM",
+    "value": "派对可从\n纪念日当天开始举办。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_AREA_OVERLAP",
+    "value": "由于举办庆祝派对所需的区域布置了其他家具，\n或处于布局范围外，无法进行邀请。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_BEFORE_TERM",
+    "value": "派对可从\n生日当天开始举办。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_CANT_OPEN",
+    "value": "由于举办庆祝派对所需的区域布置了其他家具，\n或处于布局范围外，无法进行邀请。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_CLOSED",
+    "value": "由于活动已结束，\n无法邀请参加庆祝派对。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_END",
+    "value": "已结束。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_NPC_LEAVED",
+    "value": "由于需要准备派对，\n已退出我的「世界」。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_RULE_HADER_TEXT",
+    "value": "庆祝前做的事"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_BIRTHDAY_PARTY_SAVE_CONFIRMATION",
+    "value": "由于举办庆祝派对所需的区域布置了其他家具，\n或处于布局范围外，这样的布局无法进行邀请。\n是否保存？"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_CATEGORY_REPORT_PART_TYPE",
+    "value": "请具体说明举报原因。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_COLORFUL_PASS_ALERT",
     "value": "世界通行证已过期。\n是否重新购买？"
   },
@@ -2592,12 +2808,52 @@
     "value": "把现在的“我的「世界」”发布到39景。\n请选择要发布的照片，并输入作品名称。"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_CONFIRM_REMOVE_FIXTURE_INVALID_LAYOUT",
+    "value": "存在布置有问题的家具。\n要清理该家具并保存吗？"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_DELIVERY_HARVEST_REFRESH",
+    "value": "重新长出了子叶，又可以采集了。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_HOME_LAYOUT_COST_TITLE",
+    "value": "合计布局点数（庭院）"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_HOME_LAYOUT_COST_UP",
+    "value": "庭院的合计布局点数提升了。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_FIXTURE_JOINT_RELEASE_PUT_LIMIT",
     "value": "能在我的家布置的<color=#ff5599>栅栏和道路<\/color>的最大数量提升了。"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST",
+    "value": "各{0}"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST_TITLE",
+    "value": "合计布局点数（房间）"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST_UP",
+    "value": "房间的合计布局点数提升了。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_PUT_COST",
+    "value": "{0} (第1个) \/ {1} (第2个～)"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_PUT_COST_LIMIT_OVER",
+    "value": "合计布局点数超过上限，该家具无法布置。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_FIXTURE_RELEASE_PUT_LIMIT",
     "value": "能在我的家布置的<color=#ff5599>家具<\/color>的最大数量提升了。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_SINGLE_PUT_COST",
+    "value": "{0} (第1个)"
   },
   {
     "wordingKey": "MSG_MYSEKAI_GATE_CHANGE_INTERVAL_FORMAT",
@@ -2648,6 +2904,150 @@
     "value": "是否解锁“{0}”？"
   },
   {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER_NONE",
+    "value": "暂无可显示的我的「世界」百景。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_CALCULATING",
+    "value": "正在统计大赛结果。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_CAPTURE_NPC_LEAVED",
+    "value": "前往准备拍摄。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_CONFIRM_CAPTURE",
+    "value": "是否选择这张照片？"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_CONFIRM_RESUBMIT",
+    "value": "已经发布过这个主题了。\n要重新发布吗？\n<color=#F36>*重新发布时，原发布内容的“点赞”数会被重置。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_DISCARD_SUBMISSION",
+    "value": "是否舍弃此发布内容？\n<color=#F36>*拍摄好的照片会被舍弃。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_FORCE_LOTTERY_COOLDOWN",
+    "value": "页面正在刷新，请耐心等待。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_INPUT_SUBMIT_ID",
+    "value": "请输入发布ID。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_INVALID_ENTRY",
+    "value": "现在无法外出参观此作品。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_INVALID_SEARCH_ID",
+    "value": "无法找到与输入ID相匹配的发布内容。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_INVALID_SEARCH_ID_FOR_BACK_NUMBER",
+    "value": "此发布ID为举办中的大赛的ID，无法在我的「世界」百景中搜索。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_INVALID_SEARCH_ID_FOR_COMPETITION",
+    "value": "此发布ID为我的「世界」百景的ID，无法在大赛中搜索。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LEAVE_CONFIRM",
+    "value": "是否确定\n退出{0}？"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LOADING_PAGE",
+    "value": "正在加载页面信息……"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LOTTERY_RESULT_EXIT_OUT_OF_PERIOD",
+    "value": "大赛已结束。\n将返回外出主界面。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_LOTTERY_RESULT_REFRESH_OUT_OF_PERIOD",
+    "value": "大赛已结束。\n将更新页面。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_NONE",
+    "value": "没有正在举办的\n评选大赛"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_NO_LOTTERY_SUBMIT",
+    "value": "暂无可显示的我的「世界」。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_OUT_OF_PERIOD",
+    "value": "没有正在举办的\n评选大赛"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_OUT_OF_TERM_SEARCH_ID",
+    "value": "由于输入的ID作品的相关大赛举办时间已结束，无法外出参观。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_PERIOD_END",
+    "value": "已结束。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEWED_NOTICE",
+    "value": "发布中的我的「世界」百景\n获得了“点赞”。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEW_INVALID",
+    "value": "此作品已更新，无法点赞。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEW_OUT_OF_PERIOD",
+    "value": "现在不是点赞时间，暂无可显示的我的「世界」。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_REVIEW_OUT_OF_TERM",
+    "value": "大赛已更新，无法点赞。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SELECT_SUBMISSION_SITE",
+    "value": "把目前状态下的我的家发布到我的「世界」百景。\n请选择照片拍摄区域。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SELECT_SUBMISSION_SITE_RELEASE_ROOM",
+    "value": "把目前状态下的我的家发布到我的「世界」百景。\n请选择发布范围和拍摄区域。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SKETCH_INVALID",
+    "value": "此作品已更新，无法绘制。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SKETCH_OUT_OF_TERM",
+    "value": "大赛已更新，无法绘制。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_COMPLETED",
+    "value": "已发布到我的「世界」百景。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_ID_COPY_COMPLETED",
+    "value": "已复制发布ID。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_ID_NOT_FOUND",
+    "value": "无法找到与输入ID相匹配的发布内容。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_INVALID_FOR_SITE_LEVEL",
+    "value": "由于房间的扩大、解锁，无法进行发布。 \n请先返回家中一次，随后再进行发布。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_OUT_OF_PERIOD",
+    "value": "发布时间已结束，\n无法发布这个主题。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_SUBMIT_UPDATED",
+    "value": "发布已更新。将返回主界面。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_HOUSING_COMPETITION_VISITING_CHARACTER_FROM_GATE",
+    "value": "当角色正在使用大门时无法进行发布。"
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_INVALID_TO_TRIPOD_MODE",
     "value": "后方没有空间，无法放置三脚架。"
   },
@@ -2658,6 +3058,10 @@
   {
     "wordingKey": "MSG_MYSEKAI_JOIN_ERROR",
     "value": "目前可拜访的人数已达上限，\n无法前往该玩家的我的「世界」游玩。"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_LAYOUT_COST",
+    "value": "合计布局点数"
   },
   {
     "wordingKey": "MSG_MYSEKAI_LAYOUT_EDIT_PLANNING_COUNT",
@@ -2808,6 +3212,14 @@
     "value": "{0}的剧情\n<color=#ff77AA>{1:MM\/dd HH:mm} 解锁<\/color>"
   },
   {
+    "wordingKey": "MSG_NEXT_PLAYER_EXP",
+    "value": "距离下个等级 还有<color=#FF5599>{0}<\/color>"
+  },
+  {
+    "wordingKey": "MSG_NEXT_PLAYER_EXP_MAX",
+    "value": "玩家等级\n已达到上限"
+  },
+  {
     "wordingKey": "MSG_NGWORD_BALLOON",
     "value": "存在禁用词汇"
   },
@@ -2858,6 +3270,10 @@
   {
     "wordingKey": "MSG_NOTHING_AREA_ITEM",
     "value": "没有区域道具。"
+  },
+  {
+    "wordingKey": "MSG_NOTHING_BIRTHDAY_DIALOG_BODY",
+    "value": "举办时间已结束，无法进入庆典庭院。"
   },
   {
     "wordingKey": "MSG_NOTHING_COORDINATE_ITEM",
@@ -3104,6 +3520,14 @@
     "value": "*需要在报名网站提供报名ID参加抽签。\n<color=#ff5588>*报名ID为个人专用ID，\n切勿告知他人。<\/color>"
   },
   {
+    "wordingKey": "MSG_OFFLINE_EVENT_ENTRY_EXPIRED_DIALOG_BODY",
+    "value": "活动的报名时间已结束。\n将返回主界面。"
+  },
+  {
+    "wordingKey": "MSG_OFFLINE_EVENT_ENTRY_NOTFOUND_DIALOG_BODY",
+    "value": "没有可报名的活动。\n将返回主界面。"
+  },
+  {
     "wordingKey": "MSG_OFFLINE_EVENT_EVALUATION_PERIOD",
     "value": "{0} ～\n{1}\n<color=#ff5588>*必须在这段时间内<\/color>\n<color=#ff5588>达成持续购买时长的条件。<\/color>"
   },
@@ -3244,6 +3668,10 @@
     "value": "离确定起始段位\n还有<color=#FF5599>{0}<\/color>次匹配"
   },
   {
+    "wordingKey": "MSG_PLAYER_FRAME_NONE",
+    "value": "没有边框。"
+  },
+  {
     "wordingKey": "MSG_PLAYER_KICKOUT_AND_BLOCK_RESULT",
     "value": "已将该玩家从我的「世界」屏蔽并踢出。"
   },
@@ -3304,12 +3732,60 @@
     "value": "{0}件"
   },
   {
+    "wordingKey": "MSG_PRIVETE_ROOM_CREATE_DISCRIPTION",
+    "value": "在活动规则的专用房间演出"
+  },
+  {
     "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_1",
-    "value": "每次招募都能获得各种道具奖品。\n\n*奖品的抽取会在招募结果界面进行。\n*奖品的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*奖品中可获得的“[半周年纪念]绚烂节日招募专用券”，是仅限预计于9月27日12点举办的“[半周年纪念]绚烂节日招募 梦幻Pick”中使用的招募券。请注意，一旦超过举办时间，“[半周年纪念]绚烂节日招募专用券”将无法使用。\n*奖品中可获得的“[半周年纪念]10连免费招募券”，是仅限预计于9月27日12点举办的“[半周年纪念]10连免费招募”中使用的招募券。请注意，一旦超过举办时间，“[半周年纪念]10连免费招募券”将无法使用。"
+    "value": "每次招募都能获得各种道具奖品。\n\n*奖品的抽取会在招募结果界面进行。\n*奖品的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*奖品中可获得的“[1周年纪念]绚烂节日招募专用券”，是仅限预计于3月27日12点举办的“[1周年纪念]绚烂节日招募 梦幻Pick”中使用的招募券。请注意，一旦超过举办时间，“[1周年纪念]绚烂节日招募专用券”将无法使用。\n*奖品中可获得的“[1周年纪念]免费招募券”，是仅限预计于3月27日12点举办的“[1周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1周年纪念]10连免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_1000",
+    "value": "每次招募都能获得各种道具奖品。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“绚烂节日招募专用券”，是仅限“绚烂节日招募”中使用的招募券。请注意，一旦超过举办时间，“绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“合奏徽章”，是仅限“夏日合奏嘉年华兑换所”中使用的道具。请注意，一旦超过举办时间，“合奏徽章”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_11",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_12",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_13",
+    "value": "ガチャを1回引くごとに、各種アイテムがプライズとして獲得できます。\n\n※プライズの抽選は、ガチャの結果画面にて実行されます。\n※プライズは提供割合に基づき1回ごとに抽選を行います。例えば提供割合1%のアイテムが100回中1回必ず出現するという仕組みではありません。"
   },
   {
     "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_2",
     "value": "每次招募都能获得各种道具奖品。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[2026新年]绚烂节日招募专用券”，是仅限“[2026新年]绚烂节日招募”中使用的招募券。请注意，一旦超过举办时间，“[2026新年]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[2026新年]新年免费招募券”，是仅限“[2026新年]新年免费招募”中使用的招募券。请注意，一旦超过举办时间，“[2026新年]新年免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_3",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_4",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_5",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_6",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_7",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_8",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“[1.5周年纪念]绚烂节日招募专用券”，是仅限“[1.5周年纪念]绚烂节日招募 梦幻Pick”、“[1.5周年纪念]绚烂节日招募 金色热潮”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]绚烂节日招募专用券”将无法使用。\n*Prize中可获得的“[1.5周年纪念]免费招募券”，是仅限“[1.5周年纪念]免费招募”中使用的招募券。请注意，一旦超过举办时间，“[1.5周年纪念]免费招募券”将无法使用。"
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_9",
+    "value": "每次招募都能获得各种道具Prize。\n\n*Prize的抽取会在招募结果界面进行。\n*Prize的每次抽取都会根据提供比例进行。比如即使某个道具的提供比例为1%，也并不意味着抽取100次一定会有1次抽到该道具。\n*Prize中可获得的“金牌”，可以在“主界面”->1.5周年纪念“Bright Memories 活动”->“金牌兑换所”使用。\n*请注意，“金牌”的“兑换时间”一直持续到金牌兑换所关闭为止。一旦超过兑换时间，“金牌”将无法使用。\n*“金牌”只能在金牌兑换所使用。"
   },
   {
     "wordingKey": "MSG_PRODUCT_IS_PENDING",
@@ -3324,8 +3800,24 @@
     "value": "请选择要显示称号的等级。"
   },
   {
+    "wordingKey": "MSG_PUBLISH_FREE_MATCH",
+    "value": "是否将房间公开为“自由匹配”，\n并允许其他玩家进入？"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_FREE_ROOM",
+    "value": "是否将房间公开为“自由房间”，\n并允许其他玩家进入？"
+  },
+  {
     "wordingKey": "MSG_PUBLISH_ROOM",
     "value": "是否公开房间并允许其他玩家进入？"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_VETERAN_MATCH",
+    "value": "是否将房间公开为“高手匹配”，\n并允许其他玩家进入？"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_VETERAN_ROOM",
+    "value": "是否将房间公开为“高手房间”，\n并允许其他玩家进入？"
   },
   {
     "wordingKey": "MSG_PURCHASE_LIMIT",
@@ -3440,6 +3932,34 @@
     "value": "排位赛暂未开放，敬请期待！"
   },
   {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_RATE_NOTICE",
+    "value": "·★4成员的概率是指Pick Up清单中选择所有角色时的概率。因此合计数值可能不是100%。\n·选入Pick Up清单时，成员会从“★★★★成员”一览移动至“★★★★Pick Up成员”一览。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_REGISTER_CAUTION",
+    "value": "*设置后无法更改清单成员。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_REGISTER_CONFIRM",
+    "value": "是否设置成员？"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECTED_RATE_NOTICE",
+    "value": "在Pick Up清单中选中的成员会以Pick Up概率登场。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECTION_CARD_NUMBER",
+    "value": "请从下方选择{0}名喜欢的成员。"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_SELECT_MEMBER_BALLOON",
+    "value": "先选择成员！"
+  },
+  {
+    "wordingKey": "MSG_RATE_CHOICE_GACHA_UNDECIDED_CONFIRM",
+    "value": "成员尚未确定。\n要在清单中全部设置完毕\n才可以进行\n{0}。\n是否稍后再设置Pick Up清单？"
+  },
+  {
     "wordingKey": "MSG_RATING",
     "value": "非常感谢各位玩家\n对《初音未来：缤纷舞台》的大力支持！\n\n为了让大家更好地体验游戏乐趣，\n我们今后也会继续更新游戏内容，敬请期待。\n\n请告诉我们您对游戏的感想与意见。"
   },
@@ -3456,12 +3976,20 @@
     "value": "正在确认会场的拥挤状况……"
   },
   {
+    "wordingKey": "MSG_RECEIVED_BIRTHDAY_HONOR",
+    "value": "许多盛开的祝福之花围绕在称号周围。"
+  },
+  {
     "wordingKey": "MSG_RECEIVED_CONVERT_REWARD",
     "value": "已领取转换好的道具。"
   },
   {
     "wordingKey": "MSG_RECEIVED_COSTUME",
     "value": "已获得。"
+  },
+  {
+    "wordingKey": "MSG_RECEIVED_DELIVERY_TOTAL_REWARD",
+    "value": "收集到祝福之花，获得了奖励。"
   },
   {
     "wordingKey": "MSG_RECEIVED_HAIRSTYLE",
@@ -3624,6 +4152,10 @@
     "value": "今天还有{0}次"
   },
   {
+    "wordingKey": "MSG_RETURN_TO_PLAYER_MYSEKAI",
+    "value": "将返回自己的「世界」。"
+  },
+  {
     "wordingKey": "MSG_REVIEW_GIFT",
     "value": "查看奖品"
   },
@@ -3652,12 +4184,20 @@
     "value": "是否和私人房间的玩家一起\n再演出1次？"
   },
   {
+    "wordingKey": "MSG_RE_LIVE_CUSTOM_CURRENT_MEMBER",
+    "value": "是否和自定义房间的玩家一起\n再演出一次？"
+  },
+  {
     "wordingKey": "MSG_RE_SPIN",
     "value": "再招募1次"
   },
   {
     "wordingKey": "MSG_ROOM_DISBANDED_NOT_PENALTY",
     "value": "房间已解散。\n不会对本次解散行为实施惩罚措施。"
+  },
+  {
+    "wordingKey": "MSG_RULE_SETTING_ONLY_OWNER",
+    "value": "*规则仅房主可以更改。"
   },
   {
     "wordingKey": "MSG_SALE_COSTUME_SHOP",
@@ -3668,8 +4208,16 @@
     "value": "请从下方选择想要设置的动作"
   },
   {
+    "wordingKey": "MSG_SELECT_CHARACTER_BALLOON",
+    "value": "先选择角色！"
+  },
+  {
     "wordingKey": "MSG_SELECT_CLEANUP",
     "value": "个人资料卡片尚未保存。\n是否保存后返回？"
+  },
+  {
+    "wordingKey": "MSG_SELECT_COPY_SET",
+    "value": "请从01～10中选择要复制到的位置。"
   },
   {
     "wordingKey": "MSG_SELECT_LIST",
@@ -3714,6 +4262,10 @@
   {
     "wordingKey": "MSG_SET_DISCOUNT_ANNOTATION",
     "value": "*可以享受购买任务通行证礼包时的打折优惠。"
+  },
+  {
+    "wordingKey": "MSG_SE_V2_TIME_OVER",
+    "value": "活动已结束。"
   },
   {
     "wordingKey": "MSG_SHOP_AGE_CONFIRM",
@@ -3838,6 +4390,10 @@
   {
     "wordingKey": "MSG_SINGER_NAME",
     "value": "演唱：{0}"
+  },
+  {
+    "wordingKey": "MSG_SINGLE_FIXTURE_BLUE_PRINT_BUY",
+    "value": "购买{0}尺寸"
   },
   {
     "wordingKey": "MSG_SKETCH_WARNING_OWNER_EDIT_MODE",
@@ -4026,6 +4582,14 @@
   {
     "wordingKey": "MSG_TOTAL_LIVE_POINT",
     "value": "本月的累计演出积分♪"
+  },
+  {
+    "wordingKey": "MSG_TOTAL_POWER_DETAIL_EVENT_LIMIT_CAUTION",
+    "value": "*活动举办期间，有效的综合力会限制在{0}。"
+  },
+  {
+    "wordingKey": "MSG_TOTAL_POWER_SETTING_ERROR",
+    "value": "由于设置的综合力下限超过了上限，\n无法创建房间。"
   },
   {
     "wordingKey": "MSG_TOURNAMENT_LIVE_FAILED",
@@ -4237,15 +4801,39 @@
   },
   {
     "wordingKey": "MSG_VIRTUAL_LIVE_UNTIL_DAY",
-    "value": "离开演还有{0}天"
+    "value": "距离开演还有{0}天"
   },
   {
     "wordingKey": "MSG_VIRTUAL_LIVE_UNTIL_HOUR",
-    "value": "离开演还有{0}小时"
+    "value": "距离开演还有{0}小时"
   },
   {
     "wordingKey": "MSG_VIRTUAL_LIVE_UNTIL_MINUTE",
-    "value": "离开演还有{0}分钟"
+    "value": "距离开演还有{0}分钟"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_CHARACTER_SELECT",
+    "value": "请选择想查看“1.5周年特别寄语”的角色。"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_CHARACTER_SELECTION_CONFIRM",
+    "value": "是否使用“1.5周年特别寄语券”\n观看来自{0}的1.5周年特别寄语？\n\n<color=#FF3366>*之后将无法更改。<\/color>"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_EXIT_FROM_HOME_CONFIRM",
+    "value": "要放弃观看1.5周年特别寄语吗？\n*活动期间可再次前往观看。"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_EXIT_FROM_ITEM_CONFIRM",
+    "value": "要放弃观看1.5周年特别寄语吗？"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_REWATCH_CONFIRM",
+    "value": "要再次观看来自{0}的1.5周年特别寄语吗？"
+  },
+  {
+    "wordingKey": "MSG_VIRTUAL_MESSAGE_WATCH_CONFIRM",
+    "value": "要观看来自{0}的1.5周年特别寄语吗？"
   },
   {
     "wordingKey": "MSG_VISIT_CHARACTER",
@@ -4340,8 +4928,20 @@
     "value": "是否前往外部网站？"
   },
   {
+    "wordingKey": "MSG_WEB_PAYMENT_PURCHASE_LOCK",
+    "value": "处于等待结算状态。\n在完成或取消结算前无法购买。"
+  },
+  {
     "wordingKey": "MSG_WEB_PAYMENT_REFLECT",
     "value": "在官方商城购买的以下道具已正常显示。"
+  },
+  {
+    "wordingKey": "MSG_WEB_PAYMENT_REFLECTION_AWAITING",
+    "value": "已购买的商品。\n前往主界面\n可更新商品状态。"
+  },
+  {
+    "wordingKey": "MSG_WEB_PAYMENT_TERM_PRODUCT_REFLECT",
+    "value": "已刷新{0}。"
   },
   {
     "wordingKey": "MSG_WISH_LIST_BACK_GACHA_TOP_CONFIRM",
@@ -4404,6 +5004,10 @@
     "value": "已到达活动综合排行榜前<color=#ff5588>{0}名<\/color>。\n\n为保证活动的公平公正，\n到达综合排行榜前<color=#ff5588>{1}名<\/color>的玩家\n在本次活动期间的数据继承次数将受到限制。\n\n限制时间：至活动结束（{2}）\n限制次数：剩余{3}次\n<color=#ff3366>*限制次数与各章节排行榜共通。<\/color>\n\n感谢您的理解。"
   },
   {
+    "wordingKey": "MSG_WORLD_BLOOM_LEADER_CHANGE",
+    "value": "更改队长角色时，\n已编队的支援组合将会被重置。\n是否确定更改？"
+  },
+  {
     "wordingKey": "MSG_WORLD_BLOOM_YOUR_TOTAL_EVENT_POINT",
     "value": "您的综合活动积分"
   },
@@ -4441,7 +5045,11 @@
   },
   {
     "wordingKey": "MYSEKAI_EXPIRE_SITE_HOUSING_PRESET_EXTEND_SLOT_DELETE",
-    "value": "删除并\n前往我的「世界」"
+    "value": "删除并前往\n我的「世界」"
+  },
+  {
+    "wordingKey": "MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER_REWARD",
+    "value": "入选主题“%s”百景的奖励。"
   },
   {
     "wordingKey": "NORMAL",
@@ -4589,11 +5197,11 @@
   },
   {
     "wordingKey": "SUPPORT_EVENT_PERSONAL_REWARD",
-    "value": "「月光下的中秋应援祭！」的个人奖励。"
+    "value": "「世界」巡游应援祭！的个人奖励。"
   },
   {
     "wordingKey": "SUPPORT_EVENT_REWARD_LEGEND",
-    "value": "个人奖励于10\/14统一发送到「礼物」"
+    "value": "个人奖励于2\/25统一发送到「礼物」"
   },
   {
     "wordingKey": "SUPPORT_EVENT_REWARD_LOCK",
@@ -4605,7 +5213,11 @@
   },
   {
     "wordingKey": "SUPPORT_EVENT_TOTAL_REWARD",
-    "value": "「月光下的中秋应援祭！」的世界奖励。"
+    "value": "「世界」巡游应援祭！的世界奖励。"
+  },
+  {
+    "wordingKey": "SUPPORT_EVENT_V2_STAGE_REWARD",
+    "value": "「世界」巡游应援祭！过期未领取的奖励。"
   },
   {
     "wordingKey": "TAB_TITLE_BOX_PROVISION",
@@ -4785,11 +5397,11 @@
   },
   {
     "wordingKey": "WORD_3D_MIDDLE_QUALITY",
-    "value": "3D\n標準"
+    "value": "3D\n标准"
   },
   {
     "wordingKey": "WORD_3D_N_STANDARD",
-    "value": "3D\n標準"
+    "value": "3D\n标准"
   },
   {
     "wordingKey": "WORD_50_SONGS",
@@ -4952,6 +5564,10 @@
     "value": "{\n\"title\": \"奖励详情\",\n\"list\" : [\n{\n\"head\" : \" \",\n\"desc\" : \"观看广告可获得以下奖励，1天仅限2次。\n\n·★4成员×1\n·★3成员×1\n·★2成员×1\n·演出能量饮料（小）×2\n·可爱宝石×30、帅气宝石×30、纯真宝石×30、快乐宝石×30、神秘宝石×30\n·奇迹宝石×20\n·魔法之布×50\n·魔法之线×5\n·奇异种子×5\n\n*可观看广告的次数会在每天4点重置\n*奖励内容可能会在未提前通知的情况下发生改变。\n\n■关于成员\n成员范围如下。\n*不包含限时成员、缤纷节日限定成员、组合活动限定成员、生日成员、纪念日成员、联动限定成员。\n\n◯★4成员\n★4[串连彼此心愿的星星手势] 星乃一歌\n★4[记忆的深渊] 天马咲希\n★4[因为你是我珍贵的朋友] 望月穗波\n★4[豁然开朗的答案] 日野森志步\n★4[为了“你”] 花里实乃理\n★4[与大家心意相通] 桐谷遥\n★4[最强的偶像笑容！] 桃井爱莉\n★4[世上独一无二的‘我’] 日野森雫\n★4[了解那场“传奇”] 小豆泽心羽\n★4[温暖的回忆] 白石杏\n★4[洞察到的热情] 东云彰人\n★4[户外烹饪！] 青柳冬弥\n★4[星星的旋律] 天马司\n★4[笑梦队员埋头调查！] 凤笑梦\n★4[放烟花庆祝] 草薙宁宁\n★4[晚风吹拂] 神代类\n★4[这条街上最受欢迎的专卖店] 宵崎奏\n★4[只有你知晓的静谧] 朝比奈真冬\n★4[想画的表情] 东云绘名\n★4[给予勇气的宝物] 晓山瑞希\n★4[向大家呈献首演] 初音未来\n★4[看录像的时候不要说话！] 镜音铃\n★4[腼腆的招呼] 镜音连\n★4[河童最爱吃的食物？] 巡音流歌\n★4[喝杯咖啡聊聊天] MEIKO\n★4[改成什么样比较好呢？] KAITO\n\n◯★3成员\n★3[仰望天空尽头] 星乃一歌\n★3[想做的100件事] 天马咲希\n★3[味道没变] 望月穗波\n★3[难忘的旋律] 日野森志步\n★3[演唱会前夜的决心] 花里实乃理\n★3[不是偶像的我] 桐谷遥\n★3[为梦想加油！] 桃井爱莉\n★3[在华丽的舞台上] 日野森雫\n★3[在「世界」小憩] 小豆泽心羽\n★3[热火朝天助人为乐！！] 白石杏\n★3[藏不住的焦躁] 东云彰人\n★3[断绝的情谊] 青柳冬弥\n★3[来自玩偶装的问候] 天马司\n★3[作战会议开始！] 凤笑梦\n★3[正在后台工作] 草薙宁宁\n★3[神出鬼没的表演者] 神代类\n★3[屏幕的另一边……] 宵崎奏\n★3[我是“乖乖女”] 朝比奈真冬\n★3[最佳角度] 东云绘名\n★3[无法妥协的态度] 晓山瑞希\n★3[守护的目光] 初音未来\n★3[耀眼的舞台] 镜音铃\n★3[困难的“和好”] 镜音连\n★3[指引者] 巡音流歌\n★3[精益求精的饮品] MEIKO\n★3[剧团成员招募中！] KAITO\n★3[好好休息] 望月穗波\n★3[片刻嬉戏] 晓山瑞希\n★3[骑上熊猫] 凤笑梦\n★3[欢乐满分的两人三足？] 朝比奈真冬\n★3[我想成为的是……] 日野森雫\n★3[悠闲的咖啡时光] 青柳冬弥\n★3[动物棉花糖♪] 草薙宁宁\n★3[安眠一夜] 神代类\n★3[无比重要的愿望] 天马咲希\n★3[暗中支持] 天马咲希\n★3[偶像的责任] 桐谷遥\n★3[忧郁之夜] 小豆泽心羽\n★3[介绍一下吧！！] 天马司\n★3[寻找邂逅的意义] 镜音铃\n★3[用最擅长的方法！] 镜音连\n★3[快乐的女儿节♪] 巡音流歌\n★3[偶像的心得] 巡音流歌\n★3[扩大交友圈] 花里实乃理\n★3[虚幻与美丽] 宵崎奏\n★3[传递我的心愿] 星乃一歌\n★3[渴望共同进步] 小豆泽心羽\n★3[脱缰的构思与失控] 神代类\n★3[与红色相衬的新面孔！] MEIKO\n★3[回味幸福] 东云彰人\n★3[微笑狂欢之夜！] 镜音铃\n★3[牵起迷惑的手] 晓山瑞希\n★3[想着伙伴] 望月穗波\n★3[对伙伴的敬畏] 青柳冬弥\n★3[那太狡猾了吧！] 桃井爱莉\n★3[大大的贝壳在哪里？] 初音未来\n★3[秘密交涉] 日野森雫\n★3[团长的休假日] KAITO\n★3[在天台的交谈] 初音未来\n★3[接下来是总结会] 日野森志步\n★3[取消的消息] 东云绘名\n★3[音乐为我展现的世界] 宵崎奏\n★3[我的不称职的搭档] 镜音连\n★3[军官的危机] 天马司\n★3[正确的天平] MEIKO\n★3[新歌的方向] 星乃一歌\n★3[激动的最高峰！] 白石杏\n★3[一如往常的拉面] 宵崎奏\n★3[偶像兼经纪人？！] KAITO\n★3[自由人登场！] 巡音流歌\n★3[歌牌界的顶尖偶像] 初音未来\n★3[我还以为我要不行了] 草薙宁宁\n★3[为了做出相符的东西] 东云绘名\n★3[蛋糕上的偶像♪] 镜音铃\n★3[现在开始营业！] 白石杏\n★3[未来之星的教导] 天马咲希\n★3[饱含感谢之情] 日野森志步\n★3[为了突出“我们”] 桐谷遥\n★3[被想起的色彩] 朝比奈真冬\n★3[试吃春季新餐品] MEIKO\n★3[微笑作战圆满成功] 凤笑梦\n★3[今後的發展] 日野森志步\n★3[挠痒痒怎么样？] 初音未来\n★3[管不了那么多了！] 东云彰人\n★3[肚子是不会骗人的] 青柳冬弥\n★3[用可爱捕获你的视线] 桃井爱莉\n★3[最吸引人的角度] 东云绘名\n★3[挑战的心得] MEIKO\n★3[烈日下的鼓励] 巡音流歌\n★3[喝杯柠檬水放松一下♪] 小豆泽心羽\n★3[直面心愿之歌] KAITO\n★3[与玩偶们一起] 东云彰人\n★3[寄托心愿的冰沙] 花里实乃理\n★3[想要完成最好的作品] 东云绘名\n★3[无法说出口的话] 镜音铃\n★3[我眼中最酷炫的表现！] 镜音连\n★3[模糊不清的语言] 白石杏\n★3[为了让更多人认识我们] 望月穗波\n★3[激动人心的开箱♪] 日野森雫\n★3[超级超级失落] 初音未来\n★3[闪耀无比的洪水？！] 桐谷遥\n★3[相信大家的温柔] 天马咲希\n★3[也去问问绘名弟弟吧——！] 晓山瑞希\n★3[深夜的MC特训] 花里实乃理\n★3[圣诞节已近在眼前] 小豆泽心羽\n★3[第一次体验茶道] 桃井爱莉\n★3[汽车之旅GO！GO！] 草薙宁宁\n★3[永不言败] 天马司\n★3[学姐的目光] 初音未来\n★3[在微笑前面的是] 望月穗波\n★3[回到这个地方] 桐谷遥\n★3[无可挑剔的图书委员] 青柳冬弥\n★3[很擅长料理？] 初音未来\n★3[秘密武器！凤凰机器人] 神代类\n★3[冲动的显现] KAITO\n★3[为了接近金丝雀] 草薙宁宁\n★3[期待已久的消息] 星乃一歌\n★3[相信不会消失的感情] KAITO\n★3[倾注在蝴蝶结中的关怀] 镜音连\n★3[感觉像是乔装的艺人？] 天马咲希\n★3[梦想的背后] 凤笑梦\n★3[作战成功，击掌！] 镜音铃\n★3[被堵上的出路] 东云彰人\n★3[中午的学习会] 日野森雫\n★3[休息时间] 朝比奈真冬\n★3[等待已久的通知] 晓山瑞希\n★3[和支持我们的大家一起] 望月穗波\n★3[“好吃”的三段活用] 花里实乃理\n★3[偶尔有这么一天也不错] 白石杏\n★3[半夜的纠葛] 神代类\n★3[哪怕能尽一点力] MEIKO\n★3[甜甜～的回忆] 凤笑梦\n★3[交给我吧！] 天马司\n\n◯★2成员\n★2[Leo\/need] 星乃一歌\n★2[Leo\/need] 天马咲希\n★2[Leo\/need] 望月穗波\n★2[Leo\/need] 日野森志步\n★2[MORE MORE JUMP！] 花里实乃理\n★2[MORE MORE JUMP！] 桐谷遥\n★2[MORE MORE JUMP！] 桃井爱莉\n★2[MORE MORE JUMP！] 日野森雫\n★2[Vivid BAD SQUAD] 小豆泽心羽\n★2[Vivid BAD SQUAD] 白石杏\n★2[Vivid BAD SQUAD] 东云彰人\n★2[Vivid BAD SQUAD] 青柳冬弥\n★2[Wonderlands×Showtime] 天马司\n★2[Wonderlands×Showtime] 凤笑梦\n★2[Wonderlands×Showtime] 草薙宁宁\n★2[Wonderlands×Showtime] 神代类\n★2[25点，Nightcord见。] 宵崎奏\n★2[25点，Nightcord见。] 朝比奈真冬\n★2[25点，Nightcord见。] 东云绘名\n★2[25点，Nightcord见。] 晓山瑞希\n★2[教室「世界」] 初音未来\n★2[舞台「世界」] 初音未来\n★2[街头「世界」] 初音未来\n★2[奇幻乐园「世界」] 初音未来\n★2[无人「世界」] 初音未来\n★2[舞台「世界」] 镜音铃\n★2[街頭的「世界」] 镜音连\n★2[教室「世界」] 巡音流歌\n★2[街头「世界」] MEIKO\n★2[奇幻乐园「世界」] KAITO\n★2[星之舞步] 星乃一歌\n★2[提线木偶的礼服] 东云绘名\n★2[奇幻手杖] 草薙宁宁\n★2[我是体育节组织委员！] 天马咲希\n★2[喜悦之蓝 桐谷遥\n★2[温暖的目光] MEIKO\n★2[意料之外的才能？] 青柳冬弥\n★2[闪亮驯鹿发箍☆] 凤笑梦\n★2[新年全员出动] 天马司\n★2[各种各样的温柔] 日野森志步\n★2[积极的小花] 花里实乃理\n★2[感伤的旋律] 镜音连\n★2[疯狂的怪物] 神代类\n★2[相信你] 晓山瑞希\n★2[气球艺术表演者] 天马司\n★2[虽然不该那样做……] 望月穗波\n★2[能为后辈做的事] 桃井爱莉\n★2[今春与你共赏……] 宵崎奏\n★2[废弃校舍的邂逅] 朝比奈真冬\n★2[寻找答案] MEIKO\n★2[身为搭档] 青柳冬弥\n★2[精灵灯笼♪] 巡音流歌\n★2[完美甜品] 桃井爱莉\n★2[即兴加入的舞者] 白石杏\n★2[柴郡猫与微笑] KAITO\n★2[希望说出来] 东云绘名\n★2[等待雨晴的雨伞] 星乃一歌\n★2[跳出「世界」] 镜音铃\n★2[仲夏夜庆典] 晓山瑞希\n★2[寄托心愿的海玻璃] 小豆泽心羽\n★2[冒失的信使] 花里实乃理\n★2[想要守护的笑容] 凤笑梦\n★2[抬头看到的月亮是同一个] 朝比奈真冬\n★2[曲奇饼干声援] 天马咲希\n★2[笨拙的下午茶] 宵崎奏\n★2[自豪的选择] 东云彰人\n★2[聪颖女孩] 镜音铃\n★2[引导之杖] 朝比奈真冬\n★2[碰撞心愿的坚强] 镜音连\n★2[菲尼乐园的夜晚约会] 日野森雫\n★2[为了重要的儿时伙伴] 望月穗波\n★2[Present for you！] 桐谷遥\n★2[温暖的露营风] 小豆泽心羽\n★2[不管是音乐之路还是书法之路] 日野森志步\n★2[Rainbow☆Cast] 神代类\n★2[守护初始的心愿] 初音未来\n★2[情人节淑女] 日野森雫\n★2[走向传奇] 东云彰人\n★2[帅气女骑手] 望月穗波\n★2[圣洁的侍从骑士] 镜音连\n★2[神秘之心·女巫] 桃井爱莉\n★2[只有三人的夜晚] 晓山瑞希\n★2[如樱花般怒放的偶像♪] 镜音铃\n★2[挑战代演！] 初音未来\n★2[可靠的建议] 巡音流歌\n★2[完成报告！] 日野森雫\n★2[体育节的幕后工作] 东云绘名\n★2[一丝后悔] 白石杏\n★2[美丽伴娘] 小豆泽心羽\n★2[不要松开紧握的手] 宵崎奏\n★2[挑战野外求生！] 神代类\n★2[一定要主动些才行] 星乃一歌\n★2[那些感受究竟是] 青柳冬弥\n★2[昂首挺胸一雪前耻] 日野森志步\n★2[未来未来☆神枪手！] 初音未来\n★2[夏天！集训！泳装！] 桐谷遥\n★2[可以选择等待] 巡音流歌\n★2[信赖的力量] 望月穗波\n★2[连接友谊的桥梁] 宵崎奏\n★2[各自的休憩时间] 东云彰人\n★2[可靠的前辈们] KAITO\n★2[一起即兴表演♪] 凤笑梦\n★2[尽情享受文化节♪] 镜音铃\n★2[用演奏鼓励] KAITO\n★2[各自的方法] 镜音连\n★2[看清未来] 日野森雫\n★2[限定餐单问卷调查！] 白石杏\n★2[Leo\/need一起玩雪] 日野森志步\n★2[移动途中也很重要] 东云彰人\n★2[靠自己学到的内容] 草薙宁宁\n★2[紧张的感谢消息] 星乃一歌\n★2[将寄托的心愿化为现实] 镜音连\n★2[为了更好地支持大家] MEIKO\n★2[随意但丰富的回响] 巡音流歌\n★2[倾注心意，精心准备] 天马咲希\n★2[温柔才是力量的源泉] MEIKO\n★2[无法压抑的心意] 朝比奈真冬\n★2[技术专家] 日野森志步\n★2[被友情化解] 花里实乃理\n★2[沮丧、后悔和感谢] 东云绘名\n★2[就算分隔两地，也要默默在背后] 草薙宁宁\n★2[一步一个脚印] 天马司\n★2[想象着传闻中的她] 晓山瑞希\n★2[最后的练习] 小豆泽心羽\n★2[惊喜的背后] 桐谷遥\n★2[我也很期待啦] 桃井爱莉\n★2[逐渐高涨的恐惧 巡音流歌\n★2[大家集合～！感谢演出！] 天马咲希\n★2[和姐姐一起☆] 凤笑梦\n★2[就是要光彩夺目] 初音未来\n★2[发表自己的感谢之前] 天马司\n★2[秘密的期望] KAITO\n★2[为重要的学妹送上满～满的爱] 桃井爱莉\n★2[夜晚的学习] 东云彰人\"\n},\n]\n}"
   },
   {
+    "wordingKey": "WORD_AFCOST_NOT_ENOUGH",
+    "value": "门票不足"
+  },
+  {
     "wordingKey": "WORD_AFTER",
     "value": "现在"
   },
@@ -4962,6 +5578,10 @@
   {
     "wordingKey": "WORD_AFTER_LIVE",
     "value": "后日谈·演唱会"
+  },
+  {
+    "wordingKey": "WORD_AF_TIP",
+    "value": "愚人节"
   },
   {
     "wordingKey": "Word_Age",
@@ -4980,6 +5600,10 @@
     "value": "全部"
   },
   {
+    "wordingKey": "WORD_ALL_CHARACTER",
+    "value": "全部角色"
+  },
+  {
     "wordingKey": "WORD_ALL_PERFECT",
     "value": "ALL PERFECT"
   },
@@ -4993,7 +5617,7 @@
   },
   {
     "wordingKey": "WORD_ALPHABETICAL_ORDER",
-    "value": "按字母顺序"
+    "value": "按字母顺序排序"
   },
   {
     "wordingKey": "WORD_ALPHABETICAL_ORDER_JUMP",
@@ -5276,6 +5900,10 @@
     "value": "原来"
   },
   {
+    "wordingKey": "WORD_BEGINNERGCHA_PASSTIME",
+    "value": "1774540800000"
+  },
+  {
     "wordingKey": "WORD_BEGINNER_MISSION",
     "value": "新人应援任务"
   },
@@ -5328,6 +5956,22 @@
     "value": "BGM"
   },
   {
+    "wordingKey": "WORD_BILLING_SHOP_RANDOM_BOX_DESCRIPTION_CONTENT",
+    "value": "随机道具获得概率如下："
+  },
+  {
+    "wordingKey": "WORD_BILLING_SHOP_RANDOM_BOX_DESCRIPTION_TITLE",
+    "value": "    礼包详情"
+  },
+  {
+    "wordingKey": "WORD_BILLING_SHOP_RANDOM_BOX_SENTENCE_1",
+    "value": "购买后可获得以下道具："
+  },
+  {
+    "wordingKey": "WORD_BILLING_SHOP_RANDOM_BOX_SENTENCE_2",
+    "value": "购买后可随机获得以下道具之一："
+  },
+  {
     "wordingKey": "WORD_BILLING_SHOP_RECHARGEREWARD_BUTTON_BUY",
     "value": "获得奖励"
   },
@@ -5350,6 +5994,26 @@
   {
     "wordingKey": "WORD_BIRTHDAY_ARCHIVE_TITLE",
     "value": "生日·纪念日演唱会"
+  },
+  {
+    "wordingKey": "WORD_BIRTHDAY_CRAFT_FIXTURE_TITLE",
+    "value": "用于庆祝的限定家具"
+  },
+  {
+    "wordingKey": "WORD_BIRTHDAY_HAPPY_ANNIVERSARY",
+    "value": "{0} HAPPY ANNIVERSARY"
+  },
+  {
+    "wordingKey": "WORD_BIRTHDAY_HAPPY_BIRTHDAY",
+    "value": "{0} HAPPY BIRTHDAY"
+  },
+  {
+    "wordingKey": "WORD_BIRTHDAY_MISSION_REWARD_TITLE",
+    "value": "{0}朵"
+  },
+  {
+    "wordingKey": "WORD_BIRTHDAY_MISSION_TITLE",
+    "value": "收集到的祝福之花"
   },
   {
     "wordingKey": "WORD_BLOCK",
@@ -5500,6 +6164,10 @@
     "value": "活动加成"
   },
   {
+    "wordingKey": "WORD_BONUSEVENT_TIPS",
+    "value": "※活动期间奇迹晶石、奇异种子掉落概率&经验值限时UP！"
+  },
+  {
     "wordingKey": "WORD_BONUS_DETAIL_ANOTHER_CUT",
     "value": "3DMV特殊镜头"
   },
@@ -5533,7 +6201,7 @@
   },
   {
     "wordingKey": "WORD_BONUS_EVENT_LIVE_BONUS",
-    "value": "<color=#08f4e0>演<\/color>出能量"
+    "value": "<color=#08f4e0>演<\/color>出掉落加倍"
   },
   {
     "wordingKey": "WORD_BONUS_EVENT_SPEICAL_REWARD",
@@ -5545,7 +6213,7 @@
   },
   {
     "wordingKey": "WORD_BONUS_EVENT_VASET",
-    "value": "<color=#ff78b7>限<\/color>定礼包"
+    "value": "<color=#ff78b7>感<\/color>恩限定礼包"
   },
   {
     "wordingKey": "WORD_BONUS_MISSION",
@@ -5557,7 +6225,7 @@
   },
   {
     "wordingKey": "WORD_BONUS_MISSION_EVENT_BUTTON",
-    "value": "奖励\n任务"
+    "value": "活动\n任务"
   },
   {
     "wordingKey": "WORD_BONUS_MISSION_TAB",
@@ -5646,6 +6314,18 @@
   {
     "wordingKey": "WORD_BREAK",
     "value": "中断"
+  },
+  {
+    "wordingKey": "WORD_BREAK_POINT_EXCEED_THRESHOLD",
+    "value": "茶歇时间条达到100%。\n需通过休息缓解，否则无法获得活动积分和徽章。"
+  },
+  {
+    "wordingKey": "WORD_BREAK_POINT_OVER_LIMIT",
+    "value": "由于茶歇时间条达到100%，无法获得活动积分和徽章。"
+  },
+  {
+    "wordingKey": "WORD_BREAK_POINT_OVER_LIMIT_LIVE",
+    "value": "由于演出开始时茶歇时间条达到100%，无法获得活动积分和徽章。"
   },
   {
     "wordingKey": "WORD_BROWSED",
@@ -5788,6 +6468,26 @@
     "value": "下篇"
   },
   {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_BLOOM_FESTIVAL",
+    "value": "绚烂节日限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_COLORFUL_FESTIVAL",
+    "value": "缤纷节日限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_NORMAL",
+    "value": "常规"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_TERM_LIMITED",
+    "value": "期间限定"
+  },
+  {
+    "wordingKey": "WORD_CARD_FILTER_DIALOG_CARD_TYPE_UNIT_EVENT",
+    "value": "组合活动限定"
+  },
+  {
     "wordingKey": "WORD_CARD_LIST_FILTER",
     "value": "筛选成员"
   },
@@ -5802,6 +6502,10 @@
   {
     "wordingKey": "WORD_CARD_RELEASE_CONDITION_FORMAT",
     "value": "获得“{0} {1}”"
+  },
+  {
+    "wordingKey": "WORD_CARD_SELECT_DIALOG_CARD_EMPTY",
+    "value": "---"
   },
   {
     "wordingKey": "WORD_CARD_SORT",
@@ -6168,6 +6872,10 @@
     "value": "预览"
   },
   {
+    "wordingKey": "WORD_CHECK_RULE",
+    "value": "确认规则"
+  },
+  {
     "wordingKey": "WORD_CHEERFUL_CARNIVAL_CHECK_JOIN_TEAM",
     "value": "选择阵营"
   },
@@ -6302,6 +7010,10 @@
   {
     "wordingKey": "WORD_COLLECTION_GOODS",
     "value": "无醇甜米酒"
+  },
+  {
+    "wordingKey": "WORD_COLLECTION_SHORTAGE",
+    "value": "不足收藏"
   },
   {
     "wordingKey": "WORD_COLLECTION_STAGE",
@@ -6633,7 +7345,7 @@
   },
   {
     "wordingKey": "WORD_CONTEST_IN_PROGRESS",
-    "value": "正在举办评选大赛"
+    "value": "评选大赛举办中"
   },
   {
     "wordingKey": "WORD_CONTINUE",
@@ -6685,19 +7397,19 @@
   },
   {
     "wordingKey": "WORD_CONVERT_ITEM_SURPLUS_BLUEPRINT_FIXTURE_MAIN_GENRE_CHOICE",
-    "value": "设计图随机礼盒\n- 自选 -"
+    "value": "某个东西的设计图\n（家具种类随机）"
   },
   {
     "wordingKey": "WORD_CONVERT_ITEM_SURPLUS_BLUEPRINT_RANDOM",
-    "value": "某种物品的设计图\n（所有种类随机）"
+    "value": "某个东西的设计图\n（全品类随机）"
   },
   {
     "wordingKey": "WORD_CONVERT_ITEM_SURPLUS_RECORD_CATEGORY_CHOICE",
-    "value": "一张唱片\n（组合内随机）"
+    "value": "一张唱片\n（组合随机）"
   },
   {
     "wordingKey": "WORD_CONVERT_ITEM_SURPLUS_RECORD_RANDOM",
-    "value": "随机唱片\n(ALL)"
+    "value": "一张唱片\n（全品类随机）"
   },
   {
     "wordingKey": "WORD_CONVERT_MACHINE_LEVEL",
@@ -6828,6 +7540,10 @@
     "value": "无法制作"
   },
   {
+    "wordingKey": "WORD_CRAFT_TERM_PERIOD",
+    "value": "制作时间"
+  },
+  {
     "wordingKey": "WORD_CREATE",
     "value": "创建"
   },
@@ -6865,7 +7581,7 @@
   },
   {
     "wordingKey": "WORD_CRYSTAL_SHOP",
-    "value": "水晶 商店"
+    "value": "水晶商店"
   },
   {
     "wordingKey": "WORD_CRYSTAL_SHOP_NL",
@@ -6886,6 +7602,10 @@
   {
     "wordingKey": "WORD_CURRENT_HIGH_SCORE",
     "value": "当前最高得分"
+  },
+  {
+    "wordingKey": "WORD_CURRENT_HONOR",
+    "value": "当前活动称号"
   },
   {
     "wordingKey": "WORD_CURRENT_PERIOD_SHOP",
@@ -6980,12 +7700,20 @@
     "value": "选择字体"
   },
   {
+    "wordingKey": "WORD_CUSTOM_ROOM_EN",
+    "value": "CUSTOM ROOM"
+  },
+  {
     "wordingKey": "WORD_CUTIN_EFFECT",
     "value": "立绘切入特效"
   },
   {
     "wordingKey": "WORD_DANCE",
     "value": "跳舞"
+  },
+  {
+    "wordingKey": "WORD_DASH_SYMBOL",
+    "value": "ー"
   },
   {
     "wordingKey": "WORD_DATATIME",
@@ -7106,6 +7834,10 @@
   {
     "wordingKey": "WORD_DECK_TOTAL_POWER",
     "value": "综合力"
+  },
+  {
+    "wordingKey": "WORD_DECK_TOTAL_POWER_LIMITE",
+    "value": "活动限制"
   },
   {
     "wordingKey": "WORD_DefalutMusicName",
@@ -7412,6 +8144,10 @@
     "value": "至{0:00}\/{1:00} {2:00}:{3:00}为止"
   },
   {
+    "wordingKey": "WORD_END_BIRTHDAY_CUTSCENE",
+    "value": "结束派对"
+  },
+  {
     "wordingKey": "WORD_ENTER_LIMIT",
     "value": "入场限制"
   },
@@ -7534,6 +8270,14 @@
   {
     "wordingKey": "WORD_EVENT_BONUS_PROGRESS",
     "value": "今日进度"
+  },
+  {
+    "wordingKey": "WORD_EVENT_BREAK_TIME_REFRESH_GAUGE_FULL",
+    "value": "由于茶歇时间条达到100%，\n无法获得活动积分和徽章。"
+  },
+  {
+    "wordingKey": "WORD_EVENT_BREAK_TIME_REFRESH_GAUGE_NEARLY_FULL",
+    "value": "茶歇时间条快满了。"
   },
   {
     "wordingKey": "WORD_EVENT_CLOSE",
@@ -7789,7 +8533,7 @@
   },
   {
     "wordingKey": "WORD_EVENT_SHOW_special_material_exchange",
-    "value": "幸运之花巡游兑换所"
+    "value": "兑换所"
   },
   {
     "wordingKey": "WORD_EVENT_SHOW_stamp_shop",
@@ -7996,6 +8740,10 @@
     "value": "收藏"
   },
   {
+    "wordingKey": "WORD_FAVORITE_CHARACTER_GACHA_DETAIL_TITLE",
+    "value": "自选角色"
+  },
+  {
     "wordingKey": "WORD_FAVORITE_COMMENT",
     "value": "推荐评论"
   },
@@ -8056,6 +8804,10 @@
     "value": "附发型"
   },
   {
+    "wordingKey": "WORD_FILTER_JOINED_VIRTUAL_LIVE",
+    "value": "虚拟演唱会参加情况"
+  },
+  {
     "wordingKey": "WORD_FILTER_PERIOD_LIMITED",
     "value": "期间限定"
   },
@@ -8074,6 +8826,10 @@
   {
     "wordingKey": "WORD_FILTER_TITLE_MV",
     "value": "MV"
+  },
+  {
+    "wordingKey": "WORD_FILTER_TOGGLE_NOT_JOINED_VIRTUAL_LIVE",
+    "value": "未观看虚拟演唱会"
   },
   {
     "wordingKey": "WORD_FINAL_CONFIRM",
@@ -8118,6 +8874,10 @@
   {
     "wordingKey": "WORD_FIXTURE_DETAIL",
     "value": "家具详情"
+  },
+  {
+    "wordingKey": "WORD_FIXTURE_LAYOUT_COST",
+    "value": "布局点数"
   },
   {
     "wordingKey": "WORD_FIXTURE_POSSESSION",
@@ -8196,6 +8956,10 @@
     "value": "单人演出"
   },
   {
+    "wordingKey": "WORD_FREE_ROOM_ENGLISH",
+    "value": "FREE ROOM"
+  },
+  {
     "wordingKey": "WORD_FREE_THEMA",
     "value": "自由主题"
   },
@@ -8229,7 +8993,7 @@
   },
   {
     "wordingKey": "WORD_FRIEND_INVITE_CAMPAIGN_DETAIL_JSON",
-    "value": "{\n\"title\": \"[半周年纪念]欢迎来到「世界」大作战！！\",\n\"list\" : [\n{\n\"head\" : \"■举办时间 \",\n\"desc\" : \"【活动举办时间】9\/27 00:00 ～ 11\/18 23:59\n【任务达成奖励领取时间】9\/27 00:00 ～ 11\/28 23:59\n【[邀请朋友]★4成员必出招募举办时间】9\/27 00:00 ～ 11\/22 23:59\"\n},\n{\n\"head\" : \"■任务进行方式\",\n\"desc\" : \" ▼关于邀请者\n当邀请的朋友完成邀请任务后，你就能获得豪华版奖励。\n【参加对象】在9\/27 0:00前完成教学关卡的玩家\n【活动流程】\n[1] 把邀请活动界面中的邀请码告诉你的朋友！\n[2] 只要你的朋友输入邀请码并完成全部邀请任务，你就能获得奖励！\n\n■任务进行方式\n▼关于邀请者\n邀请满足条件的新居民完成邀请任务，即可获得豪华奖励。\n\n【活动对象】\n9\/26 23:59以前完成新手教学的居民\n\n【活动流程】\n[1] 把你的个人专属邀请码分享给朋友吧！\n[2] 只要你的朋友输入邀请码并完成全部邀请任务，你就能获得奖励！\n\n【活动奖励】\n第1位新居民完成邀请任务获得的奖励\n・首次限定：[邀请朋友]★4成员必出招募券×1\n・第二次起：心愿碎片×1000\n\n第2~10位新居民完成邀请任务获得的奖励\n・每有1位完成任务即可获得心愿碎片×50\n\n※在本活动中获得过首发限定奖励后，下次邀请活动时可获得的奖励可能会不同。\n\n▼关于被邀请者\n通过挑战邀请任务，来获得豪华奖励吧！\n\n【活动对象】\n9\/27 00:00以后完成新手教学的居民\n\n【活动流程】\n[1] 让正在游玩《初音未来：缤纷舞台》的朋友告诉你邀请码，然后登录游戏，在邀请活动界面中输入获得的邀请码吧！\n[2] 看主线剧情时，不要跳过或快进！\n\n【活动奖励】\n观看完5话主线剧情\n・心愿碎片×300\n\n观看完10话主线剧情\n・水晶×300\n\n观看完20话主线剧情\n・[邀请朋友]★4成员必出招募券×1\n\"\n},\n{\n\"head\" : \" ■关于[邀请朋友]★4成员必出招募\",\n\"desc\" : \" ・此招募为[邀请朋友]★4成员必出招募券专属招募。\n・消耗1张[邀请朋友]★4成员必出招募券可进行1次招募。\n・该招募一定会出现★4成员。\n・出现的★4成员是2025\/3\/27 12:00为止在招募中登场过的常驻成员。\n※不会出现缤纷节日招募限定、期间限定、生日限定、纪念日限定、联动限定成员｡\n・[邀请朋友]必中★4成员招募只会在持有该招募券时出现在招募界面。\"\n},\n{\n\"head\" : \" ■注意事项\",\n\"desc\" : \" ・活动时间若有变更，恕不另行通知。\n・[邀请朋友]★4成员必出招募券无法使用于下次举办的[邀请朋友]★4成员必出招募。\n・若于本活动领取过首次限定奖励，在今后的邀请活动中能获得的奖励可能会有所不同。\n・被邀请的居民在完成所有邀请任务时，邀请的居民能了解到该居民观看完了哪些组合的主线剧情。\n・若不在任务奖励领取期间领取完成任务的奖励的话，该奖励将无法获得，敬请注意。\"\n},\n]\n}"
+    "value": "{\n  \"title\": \"欢迎来到「世界」大作战！！\",\n  \"list\": [\n    {\n      \"head\": \"■举办时间\",\n      \"desc\": \"【活动举办时间】3\/27 12:00 ～ 4\/26 23:59\\n【任务达成奖励领取时间】3\/27 12:00 ～ 5\/4 23:59\\n【★4成员必出招募举办时间】3\/27 00:00 ～\"\n    },\n    {\n      \"head\": \"■任务进行方式\",\n      \"desc\": \"▼关于邀请者\\n当邀请的朋友完成邀请任务后，你就能获得豪华版奖励。\\n【参加对象】在3\/27 12:00前完成教学关卡的玩家\\n【活动流程】\\n[1] 把邀请活动界面中的邀请码告诉你的朋友！\\n[2] 只要你的朋友输入邀请码并完成全部邀请任务，你就能获得奖励！\\n\\n■任务进行方式\\n▼关于邀请者\\n邀请满足条件的新居民完成邀请任务，即可获得豪华奖励。\\n\\n【活动对象】\\n3\/27 12:00以前完成新手教学的居民\\n\\n【活动流程】\\n[1] 把你的个人专属邀请码分享给朋友吧！\\n[2] 只要你的朋友输入邀请码并完成全部邀请任务，你就能获得奖励！\\n\\n【活动奖励】\\n第1位新居民完成邀请任务获得的奖励\\n・首次限定：★4成员必出招募券×1\\n・第二次起：心愿碎片×1000\\n\\n第2~10位新居民完成邀请任务获得的奖励\\n・每有1位完成任务即可获得心愿碎片×50\\n\\n※在本活动中获得过首发限定奖励后，下次邀请活动时可获得的奖励可能会不同。\\n\\n▼关于被邀请者\\n通过挑战邀请任务，来获得豪华奖励吧！\\n\\n【活动对象】\\n3\/27 12:00以前完成新手教学的居民\\n\\n【活动流程】\\n[1] 让正在游玩《初音未来：缤纷舞台》的朋友告诉你邀请码，然后登录游戏，在邀请活动界面中输入获得的邀请码吧！\\n[2] 看主线剧情时，不要跳过或快进！\\n\\n【活动奖励】\\n观看完5话主线剧情\\n・心愿碎片×300\\n\\n观看完10话主线剧情\\n・水晶×300\\n\\n观看完20话主线剧情\\n・★4成员必出招募券×1\"\n    },\n    {\n      \"head\": \"■关于4成员必出招募\",\n      \"desc\": \"・此招募为★4成员必出招募券专属招募。\\n・消耗1张★4成员必出招募券可进行1次招募。\\n・该招募一定会出现★4成员。\\n・出现的★4成员是2025\/3\/27 12:00为止在招募中登场过的常驻成员。\\n※不会出现缤纷节日招募限定、期间限定、生日限定、纪念日限定、联动限定成员｡\\n・必中★4成员招募只会在持有该招募券时出现在招募界面。\"\n    },\n    {\n      \"head\": \"■注意事项\",\n      \"desc\": \"・活动时间若有变更，恕不另行通知。\\n・★4成员必出招募券无法使用于下次举办的[邀请朋友]★4成员必出招募。\\n・若于本活动领取过首次限定奖励，在今后的邀请活动中能获得的奖励可能会有所不同。\\n・被邀请的居民在完成所有邀请任务时，邀请的居民能了解到该居民观看完了哪些组合的主线剧情。\\n・若不在任务奖励领取期间领取完成任务的奖励的话，该奖励将无法获得，敬请注意。\"\n    }\n  ]\n}"
   },
   {
     "wordingKey": "WORD_FRIEND_INVITE_CODE",
@@ -8496,12 +9260,20 @@
     "value": "举办时间 至{0}为止"
   },
   {
+    "wordingKey": "WORD_GACHA_MYSEKAI_FIXTURE",
+    "value": "附带家具"
+  },
+  {
     "wordingKey": "WORD_GACHA_OMAKE_CHARA_TICKET_EXCHANGE_DIALOG",
     "value": "附带\n奖励"
   },
   {
     "wordingKey": "WORD_GACHA_SELECT_LIST",
     "value": "自选清单招募"
+  },
+  {
+    "wordingKey": "WORD_GACHA_STEP",
+    "value": "STEP"
   },
   {
     "wordingKey": "WORD_GACHA_SUMMARY",
@@ -8997,7 +9769,7 @@
   },
   {
     "wordingKey": "WORD_HAIR_DETAIL_MESSAGE_3",
-    "value": "·“<color=#FF3366>{0}<\/color>”无法与部分专用饰品同时设置。"
+    "value": "·“<color=#FF3366>{0}<\/color>”无法与部分专属饰品同时设置。"
   },
   {
     "wordingKey": "WORD_HAIR_TYPE",
@@ -9052,6 +9824,10 @@
     "value": "持有的付费水晶"
   },
   {
+    "wordingKey": "WORD_HAVE_SUPPORTV2HONOR",
+    "value": "已获得"
+  },
+  {
     "wordingKey": "WORD_HAVE_TICKET",
     "value": "持有的票券"
   },
@@ -9078,6 +9854,10 @@
   {
     "wordingKey": "WORD_HIDE_MUSIC_NAME",
     "value": "？？？"
+  },
+  {
+    "wordingKey": "WORD_HIDE_ROOM_ID",
+    "value": "-----"
   },
   {
     "wordingKey": "WORD_HIGH_SCORE",
@@ -9420,6 +10200,10 @@
     "value": "参加情况"
   },
   {
+    "wordingKey": "WORD_JOIN_TOTAL_POWER_SETTING",
+    "value": "设置允许参加的综合力"
+  },
+  {
     "wordingKey": "WORD_KEY_SOTRY",
     "value": "关键剧情"
   },
@@ -9494,6 +10278,10 @@
   {
     "wordingKey": "WORD_LIMITED_FIRST_BONUS",
     "value": "首次奖励"
+  },
+  {
+    "wordingKey": "WORD_LIMITED_FIXTURE",
+    "value": "期间限定"
   },
   {
     "wordingKey": "WORD_LIMITED_SET_PERIOD",
@@ -9604,6 +10392,10 @@
     "value": "4点重置"
   },
   {
+    "wordingKey": "WORD_LIVE_BOOST_RECOMMENDED",
+    "value": "茶歇时间条已经满了。"
+  },
+  {
     "wordingKey": "WORD_LIVE_BOOST_RECOVER",
     "value": "恢复演出能量"
   },
@@ -9696,6 +10488,10 @@
     "value": "快速获得演出积分！"
   },
   {
+    "wordingKey": "WORD_LIVE_MUSIC_SELECT_SETTING",
+    "value": "选择歌曲"
+  },
+  {
     "wordingKey": "WORD_LIVE_NOTE_SETTING",
     "value": "音符设置"
   },
@@ -9710,6 +10506,14 @@
   {
     "wordingKey": "WORD_LIVE_P",
     "value": "演出积分"
+  },
+  {
+    "wordingKey": "WORD_LIVE_PLAYER_INFO_OFF",
+    "value": "无"
+  },
+  {
+    "wordingKey": "WORD_LIVE_PLAYER_INFO_ON",
+    "value": "有"
   },
   {
     "wordingKey": "WORD_LIVE_POINT",
@@ -9730,6 +10534,10 @@
   {
     "wordingKey": "WORD_LIVE_ROTATION_MODE",
     "value": "演唱会画面上下翻转"
+  },
+  {
+    "wordingKey": "WORD_LIVE_SCORE_SETTING",
+    "value": "得分的计算方法"
   },
   {
     "wordingKey": "WORD_LIVE_SETTING",
@@ -9814,6 +10622,10 @@
   {
     "wordingKey": "Word_Login_Faile",
     "value": "登录失败，请重新登录"
+  },
+  {
+    "wordingKey": "Word_Login_Monthly",
+    "value": "本月登录奖励"
   },
   {
     "wordingKey": "WORD_LOGPOUT",
@@ -9906,6 +10718,10 @@
   {
     "wordingKey": "WORD_MASTER_LESSON_POSSIBLE",
     "value": "可进行专家训练"
+  },
+  {
+    "wordingKey": "WORD_MASTER_PIECE_SP",
+    "value": "特殊道具"
   },
   {
     "wordingKey": "WORD_MASTER_PRACTICE",
@@ -10290,6 +11106,10 @@
   {
     "wordingKey": "WORD_MULTI_LIVE",
     "value": "多人演出"
+  },
+  {
+    "wordingKey": "WORD_MULTI_TOTAL_SCORE",
+    "value": "整体得分"
   },
   {
     "wordingKey": "WORD_MUSIC",
@@ -10817,7 +11637,7 @@
   },
   {
     "wordingKey": "WORD_MUSIC_CATEGORY_LIMITED",
-    "value": "愚人节"
+    "value": "限时"
   },
   {
     "wordingKey": "WORD_MUSIC_CATEGORY_OTHER",
@@ -10892,6 +11712,10 @@
     "value": "选择歌曲"
   },
   {
+    "wordingKey": "WORD_MUSIC_SELECT_ALL_PLAYER",
+    "value": "全员选择"
+  },
+  {
     "wordingKey": "WORD_MUSIC_SELECT_BACK",
     "value": "选择歌曲"
   },
@@ -10902,6 +11726,10 @@
   {
     "wordingKey": "WORD_MUSIC_SELECT_ORDER",
     "value": "选择歌曲的排序设置"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SELECT_OWNER",
+    "value": "房主选择"
   },
   {
     "wordingKey": "WORD_MUSIC_SHOP",
@@ -10918,6 +11746,10 @@
   {
     "wordingKey": "WORD_MV_DATA",
     "value": "MV数据"
+  },
+  {
+    "wordingKey": "WORD_MV_ONLY_DECK_NAME",
+    "value": "MV专用组合"
   },
   {
     "wordingKey": "WORD_MV_ON_JACKET",
@@ -10980,6 +11812,34 @@
     "value": "您正受到处罚，暂时无法发言。"
   },
   {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_CLOSE_CONFIRM",
+    "value": "是否要结束庆祝派对？\n*活动期间可重温派对的经历。"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_CONFIRM",
+    "value": "要邀请{0}参加庆祝派对吗？"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_CRAFT_TERM",
+    "value": "制作限定家具"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_DATE_PERIOD",
+    "value": "{0:MM\/dd HH:mm} ～ {1:MM\/dd HH:mm}"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_HARVEST_TERM",
+    "value": "获取庆典甘露"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_REMEMBER_CONFIRM",
+    "value": "要回忆{0}的庆祝派对吗？"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_BIRTHDAY_PARTY_TERM",
+    "value": "庆祝派对"
+  },
+  {
     "wordingKey": "WORD_MYSEKAI_CAN_PUT",
     "value": "已布置的家具"
   },
@@ -11004,6 +11864,22 @@
     "value": "每天更新"
   },
   {
+    "wordingKey": "WORD_MYSEKAI_DELIVERY_DELIVERY_OF_PERIOD",
+    "value": "交纳时间已结束。"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_DELIVERY_FLOWER_BLOOM_UNTIL",
+    "value": "距离花开"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_DELIVERY_HARVEST_OF_PERIOD",
+    "value": "获取时间已结束。"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_DELIVERY_MEMBER_BONUS",
+    "value": "成员加成+{0}%！"
+  },
+  {
     "wordingKey": "WORD_MYSEKAI_DETAIL_JSON",
     "value": "{\n \"list\": [\n {\n \"head\": \"■礼包内容\",\n \"desc\": \"购买<color=#FF5599>我的「世界」任务通行证<\/color>，能立刻获得付费水晶×2010、心愿碎片×300，并解锁当月演出任务我的「世界」奖励。通过完成当月演出任务，获取大量奖励。\n一起购买<color=#FF5599>我的「世界」任务通行证<\/color>与<color=#FF5599>白金任务通行证·进阶版<\/color>，可获得优惠减免。如已单独购买<color=#FF5599>白金任务通行证·进阶版<\/color>或<color=#FF5599>我的「世界」任务通行证<\/color>，当月内购买另一通行证，依然可享受优惠。\n各商品价格如下：\n<color=#FF5599>我的「世界」任务通行证<\/color>：98元\n<color=#FF5599>白金任务通行证·进阶版<\/color>：98元\n<color=#FF5599>我的「世界」任务通行证<\/color>+<color=#FF5599>白金任务通行证·进阶版<\/color>：166元\"\n },\n {\n \"head\": \"■解锁演出任务我的「世界」奖励\",\n \"desc\": \"解锁演出任务我的「世界」奖励，可根据本月累计演出积分获得。\n·[限定角色家具]玩偶设计图（S\/M\/L）×最多6～7种\n·七彩记忆×最多20个\n·空白设计图×最多2张\n·电锯×最多1个\n·凿岩机×最多1个\n·心愿碎片×最多700个\n·演出能量饮料（大）×最多50个\n*七彩记忆是用来兑换喜爱角色的记忆的道具。\n*七彩记忆可在[菜单]>[兑换所]>[心愿碎片·记忆兑换所]>[七彩记忆]中兑换。\n※[限定角色家具]玩偶设计图的种类每个月都可能有所不同。详情请查看每月第1天0点发布的“我的「世界」任务通行证”的开启销售通知。\"\n },\n {\n \"head\": \"■商品交付时间\",\n \"desc\": \"·礼包内容：购买后立即交付。\n·演出任务我的「世界」奖励：购买后，根据累计演出积分获得量，在[任务]>[演出]界面交付。\n*演出任务需要的演出积分、奖励内容和各阶段的详情，可在[任务]>[演出]界面查看。\n*水晶需要提前支付。\"\n },\n {\n \"head\": \"■商品的退换货\",\n \"desc\": \"出于商品特性，一律不接受退换货。\"\n },\n {\n \"head\": \"■注意事项\",\n \"desc\": \"·演出任务会在每月第1天0点重置。\n·演出任务我的「世界」奖励的解锁，以及与白金任务通行证一起购买时的优惠，仅在购买当月有效。\n·解锁演出任务我的「世界」奖励后，也会发放购买前获得的本月累计演出积分的奖励。\n·演出任务我的「世界」奖励中未领取的部分，会和普通演出任务奖励一样，在下个月发放到礼物中。\n·发放到礼物中的演出任务我的「世界」奖励的领取期限，为发放到礼物后的30天内。\n·请注意，购买“我的「世界」任务通行证”后，即使未领取所有的奖励，累计演出积分未达到标准的部分也会失效。\n·更换相同操作系统的设备或者继承到不同操作系统后，“我的「世界」任务通行证”的购买信息会得到继承，可继续领取奖励。\n·“七彩记忆”是用来兑换喜爱角色的记忆的道具。\n·七彩记忆可在[菜单]>[兑换所]>[心愿碎片·记忆兑换所]>[七彩记忆]中兑换。\n·我的「世界」任务通行证中登场的限定角色家具的“玩偶设计图”不会出现在我的「世界」的“秘密商店”中。\n·我的「世界」任务通行证中登场的限定角色家具的“玩偶设计图”无法绘制。\n·我的「世界」任务通行证中登场的限定角色家具的“玩偶设计图”今后有可能再次登场。\n·我的「世界」任务通行证中可获得的家具和道具今后有可能出现变更。\"\n }\n ]\n}"
   },
@@ -11018,6 +11894,10 @@
   {
     "wordingKey": "WORD_MYSEKAI_FIXTURE_RELEASE_PUT_LIMIT",
     "value": "布置物品数量"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_FIXTURE_TOTAL_PUT_COST",
+    "value": "合计布局点数"
   },
   {
     "wordingKey": "WORD_MYSEKAI_GATE_CHARACTER_VISIT_COUNT_RATE",
@@ -11052,12 +11932,224 @@
     "value": "最初来访的角色"
   },
   {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_AGGREGATING",
+    "value": "正在统计……"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER",
+    "value": "我的「世界」百景"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_BACK_NUMBER_EN",
+    "value": "MYSEKAI BEST SELECTION"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_COMMENT_TITLE",
+    "value": "个性留言"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_DEFAULT_SUBMIT_NAME",
+    "value": "{0}的「世界」"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_LATEST_BACK_NUMBER",
+    "value": "最新一期"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_LOTTERY_RESULT",
+    "value": "大赛"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_LOTTERY_RESULT_EN",
+    "value": "CONTEST"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_NEW_ARRIVAL",
+    "value": "新作"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_PERIOD_TITLE",
+    "value": "点赞时间"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_PHOTO_TITLE",
+    "value": "照片"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_POPULAR",
+    "value": "人气"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_RECOMMEND",
+    "value": "推荐"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_FIRST_FLOOR",
+    "value": "1楼的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_HOME",
+    "value": "庭院的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_SECOND_FLOOR",
+    "value": "2楼的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_SUBMISSION_NAME",
+    "value": "发布名"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_THIRD_FLOOR",
+    "value": "3楼的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_REPORT_PART_TYPE_WORD",
+    "value": "个性留言"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_RESUBMIT",
+    "value": "重新发布"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_RE_CAPTURE",
+    "value": "重拍"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SCOPE_TITLE",
+    "value": "发布范围"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SELECT_SCREENSHOT",
+    "value": "选择照片"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SELECT_SCREENSHOT_LIST",
+    "value": "请选择1张要发布的照片。"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SELECT_SUBMISSION_SCOPE_TITLE",
+    "value": "发布范围"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SELECT_SUBMISSION_SITE_TITLE",
+    "value": "照片拍摄区域"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMISSION_INFO",
+    "value": "发布信息"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT",
+    "value": "发布"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMITTED_MYSEKAI",
+    "value": "发布中的我的「世界」"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_AFTER",
+    "value": "现在"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_BEFORE",
+    "value": "原来"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_SCOPE_BESIDES_2F",
+    "value": "2楼除外"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_SCOPE_BESIDES_2F_3F",
+    "value": "2楼·3楼除外"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_TITLE_FIRST_FLOOR",
+    "value": "1楼"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_TITLE_HOME",
+    "value": "庭院"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_TITLE_SECOND_FLOOR",
+    "value": "2楼"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_CONFIRM_SITE_TITLE_THIRD_FLOOR",
+    "value": "3楼"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_ID",
+    "value": "发布ID"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_ID_SEARCH",
+    "value": "搜索发布ID"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_PERIOD",
+    "value": "发布时间"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_RELOAD",
+    "value": "更新"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_REVIEW",
+    "value": "点赞"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_THEME",
+    "value": "主题"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_SUBMIT_TITLE",
+    "value": "发布名"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_TAG_POPULAR_TITLE",
+    "value": "人气"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_TAG_TREND_TITLE",
+    "value": "飙升！"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_TO_SCREENSHOT",
+    "value": "前往拍摄"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_COMPETITION_TREND",
+    "value": "飙升"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_REPORT_PART_TYPE_FIRST_FLOOR",
+    "value": "1楼的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_REPORT_PART_TYPE_HOME",
+    "value": "庭院的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_REPORT_PART_TYPE_SECOND_FLOOR",
+    "value": "2楼的布局"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_HOUSING_REPORT_PART_TYPE_THIRD_FLOOR",
+    "value": "3楼的布局"
+  },
+  {
     "wordingKey": "WORD_MYSEKAI_INFO",
     "value": "我的「世界」信息"
   },
   {
     "wordingKey": "WORD_MYSEKAI_INVALID_ANIMATION_SPACE",
     "value": "存在需要确保相应互动空间的家具。\n请重新布置。"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_INVALID_FIXTURE_LIST_OK_BUTTON",
+    "value": "清理并保存"
   },
   {
     "wordingKey": "WORD_MYSEKAI_INVALID_LAYOUT",
@@ -11074,6 +12166,10 @@
   {
     "wordingKey": "WORD_MYSEKAI_ITEM_MAX",
     "value": "999+"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_LAYOUT_COST_ORDER",
+    "value": "按布局点数排序"
   },
   {
     "wordingKey": "WORD_MYSEKAI_MATERIAL_MAX",
@@ -11113,7 +12209,7 @@
   },
   {
     "wordingKey": "WORD_MYSEKAI_REVIEW_FAIL_CN",
-    "value": "您的内容修改存在不适宜的内容，已经将所有布局内容清空。"
+    "value": "因未通过审核或网络延迟，您的布局修改已被重置，请检查布局后重新提交审核。"
   },
   {
     "wordingKey": "WORD_MYSEKAI_REVIEW_TIPS",
@@ -11157,7 +12253,7 @@
   },
   {
     "wordingKey": "WORD_MY_SEKAI_MATERIAL_GAME_CHARACTER",
-    "value": "七彩记忆"
+    "value": "记忆"
   },
   {
     "wordingKey": "WORD_NAME",
@@ -11169,7 +12265,7 @@
   },
   {
     "wordingKey": "WORD_NEWLY_WRITTEN_MUSIC",
-    "value": "「世界」歌曲"
+    "value": "「世界」活动歌曲"
   },
   {
     "wordingKey": "WORD_NEWS",
@@ -11214,6 +12310,10 @@
   {
     "wordingKey": "WORD_NORMAL_MISSION",
     "value": "普通任务"
+  },
+  {
+    "wordingKey": "WORD_NORMAL_SCORE_LIVE_MODE",
+    "value": "普通模式"
   },
   {
     "wordingKey": "WORD_NORMAL_VOICE",
@@ -11477,7 +12577,7 @@
   },
   {
     "wordingKey": "WORD_ONCE_A_WEEK_GACHA_END_AT",
-    "value": "每周一重置{0}:00次数"
+    "value": "每周一{0}:00重置"
   },
   {
     "wordingKey": "WORD_ONCE_CHECK_AGAIN_LIVE",
@@ -11630,6 +12730,10 @@
   {
     "wordingKey": "WORD_OTHER_COUNT",
     "value": "其他{0}件"
+  },
+  {
+    "wordingKey": "WORD_OTHER_FIXTURE_BLUE_PRINT",
+    "value": "及其他{0}种"
   },
   {
     "wordingKey": "WORD_OTHER_KIND_COUNT",
@@ -11870,6 +12974,14 @@
   {
     "wordingKey": "WORD_PLAYER_COMMENT",
     "value": "个性签名"
+  },
+  {
+    "wordingKey": "WORD_PLAYER_FRAME",
+    "value": "边框"
+  },
+  {
+    "wordingKey": "WORD_PLAYER_FRAME_LIST_PREVIEW",
+    "value": "列表预览"
   },
   {
     "wordingKey": "WORD_PLAYER_ID",
@@ -12117,7 +13229,7 @@
   },
   {
     "wordingKey": "WORD_PRESET_HAD_BEEN_SET_CONFIRMATION",
-    "value": "将<color=#F59>{0}<\/color>的预设布局布置到我的「世界」，\n现在布置的家具会被清理，是否继续？\n<color=#F36>*目前布置在我的「世界」中的家具会被清理后重新布置。<\/color>\n<color=#F36>*包含方块家具时，对应家具需要在所持物品中，\n或已处于当前区域才能被布置。<\/color>"
+    "value": "将<color=#F59>{0}<\/color>的预设布局布置到我的「世界」，\n现在布置的家具会被清理，是否继续？\n\n<color=#F36>*目前布置在我的「世界」中的家具会被清理后重新布置。<\/color>"
   },
   {
     "wordingKey": "WORD_PRESET_NO_HAVE_CONFIRMATION",
@@ -12156,6 +13268,10 @@
     "value": "预览"
   },
   {
+    "wordingKey": "WORD_PREVIEW_EVENT_BREAK",
+    "value": "茶歇时间条快变满了。"
+  },
+  {
     "wordingKey": "WORD_PREVIEW_NOTE_SHOW_TIME_FORMAT",
     "value": "{0:0.000}秒"
   },
@@ -12192,8 +13308,12 @@
     "value": "私人房间"
   },
   {
+    "wordingKey": "WORD_PRIVATE_ROOM_EN",
+    "value": "PRIVATE ROOM"
+  },
+  {
     "wordingKey": "WORD_PRIZE_GIFT",
-    "value": "奖品"
+    "value": "奖品说明"
   },
   {
     "wordingKey": "WORD_PRIZE_GIFT_SUMMARY",
@@ -12376,6 +13496,18 @@
     "value": "★4成员"
   },
   {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_HEADER_MAIN",
+    "value": "主栏位"
+  },
+  {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_HEADER_SUB",
+    "value": "副栏位"
+  },
+  {
+    "wordingKey": "WORD_RATE_CHOICE_GACHA_SELECT_MEMBER_SORTING",
+    "value": "排序"
+  },
+  {
     "wordingKey": "WORD_RATING_TITLE",
     "value": "期待您的评价"
   },
@@ -12430,6 +13562,10 @@
   {
     "wordingKey": "WORD_RECEIPT_DEADLINE",
     "value": "领取期限"
+  },
+  {
+    "wordingKey": "WORD_RECEIVED",
+    "value": "已领取"
   },
   {
     "wordingKey": "WORD_RECEIVE_PRESENT",
@@ -12548,6 +13684,10 @@
     "value": "重新进入"
   },
   {
+    "wordingKey": "WORD_REFRESH_GAUGE",
+    "value": "茶歇"
+  },
+  {
     "wordingKey": "WORD_REGISTER",
     "value": "添加"
   },
@@ -12608,6 +13748,10 @@
     "value": "活动时开放！"
   },
   {
+    "wordingKey": "WORD_REMAIN_BEFORE_SHOW",
+    "value": "距离开演"
+  },
+  {
     "wordingKey": "WORD_REMAIN_NUM",
     "value": "剩余次数"
   },
@@ -12664,12 +13808,20 @@
     "value": "重置旋转"
   },
   {
+    "wordingKey": "WORD_REST",
+    "value": "还有"
+  },
+  {
     "wordingKey": "WORD_RESTRICT_TIME",
     "value": "离功能限制解除还有"
   },
   {
     "wordingKey": "WORD_REST_P_VALUE",
     "value": "还差{0}积分"
+  },
+  {
+    "wordingKey": "WORD_REST_TILE",
+    "value": "还有{0}格。"
   },
   {
     "wordingKey": "WORD_REST_TIME",
@@ -12828,6 +13980,14 @@
     "value": "旋转"
   },
   {
+    "wordingKey": "WORD_ROUND_N",
+    "value": "多周目"
+  },
+  {
+    "wordingKey": "WORD_ROUND_ONE",
+    "value": "一周目"
+  },
+  {
     "wordingKey": "WORD_RUFUND_DESCRIPTION",
     "value": "已去除了您近期申请退款的商品。如有任何疑问，请联系客服。"
   },
@@ -12872,12 +14032,20 @@
     "value": "已保存，\n待提交审核"
   },
   {
+    "wordingKey": "WORD_SAVE_FAIL",
+    "value": "保存失败"
+  },
+  {
     "wordingKey": "WORD_SAVE_MYLIST",
     "value": "保存至歌单"
   },
   {
     "wordingKey": "WORD_SAVE_RETURN",
     "value": "保存并返回"
+  },
+  {
+    "wordingKey": "WORD_SAVE_SUCCESS",
+    "value": "保存成功"
   },
   {
     "wordingKey": "WORD_SCHEDULE",
@@ -12989,7 +14157,7 @@
   },
   {
     "wordingKey": "WORD_SEKAI_ECHO_SUPPORT",
-    "value": "{\n  \"title\": \"「世界」的回响\",\n  \"list\": [\n    {\n      \"head\": \" \",\n      \"desc\": \"·“「世界」的回响”不会收录混合成员活动、连接「世界」活动。\\n·“「世界」的回响”将持续收录后续上线的组合成员活动。\\n·3月27日后上线的组合成员活动，将于4.0版本更新后收录。\\n·3月27日后上线的组合成员活动，不支持称号升级。\"\n    },\n    {\n      \"head\": \"■活动卡片与卡片任务\",\n      \"desc\": \"\\n·活动卡片收录了当期活动对应的物料，可通过活动卡片快速前往相关任务或查看物料的获取信息。\\n·“「世界」的回响”收录的每期活动都有对应的活动卡片任务，完成活动卡片任务即可解锁“CLEAR\/COMPLETE”状态，并获得活动卡片的相关奖励。\\n·关于神代类的“惜别谢幕”活动，由于对应活动歌曲空缺，可通过游玩歌曲《变身土豆》、《Showtime Ruler》、《サイバーパンクデッドボーイ》中的任一首来积累任务进度。\"\n    },\n    {\n      \"head\": \"■称号升级与称号升级任务\",\n      \"desc\": \"\\n·往期组合成员活动的称号可通过完成称号升级任务，晋升到“纪念”、“初芒”、“闪耀”等级。\\n·每期组合成员活动称号的回响点数不互通，各等级之间的回响点数可被继承。\\n·完成活动卡片任务获取的回响点数，需要前往称号升级界面使用。\\n·关于神代类的“惜别谢幕”活动，由于对应活动歌曲空缺，可通过游玩歌曲《变身土豆》、《Showtime Ruler》、《サイバーパンクデッドボーイ》中的任一首来积累任务进度。\"\n    }\n  ]\n}"
+    "value": "{\n \"title\": \"「世界」的回响\",\n \"list\": [\n {\n \"head\": \" \",\n \"desc\": \"·“「世界」的回响”不会收录混合成员活动、连接「世界」活动。\\n·“「世界」的回响”将持续收录后续上线的组合成员活动。\\n·3月27日后上线的组合成员活动，将于4.0版本更新后收录。\\n·3月27日后上线的组合成员活动，不支持称号升级。\"\n },\n {\n \"head\": \"■活动卡片与卡片任务\",\n \"desc\": \"\\n·活动卡片收录了当期活动对应的物料，可通过活动卡片快速前往相关任务或查看物料的获取信息。\\n·“「世界」的回响”收录的每期活动都有对应的活动卡片任务，完成活动卡片任务即可解锁“CLEAR\/COMPLETE”状态，并获得活动卡片的相关奖励。\\n·关于神代类的“惜别谢幕”活动，由于对应活动歌曲空缺，可通过游玩歌曲《变身土豆》、《Showtime Ruler》、《CYBER PUNK DEAD BOY》中的任一首来积累任务进度。\"\n },\n {\n \"head\": \"■称号升级与称号升级任务\",\n \"desc\": \"\\n·往期组合成员活动的称号可通过完成称号升级任务，晋升到“纪念”、“初芒”、“闪耀、“”璀璨“等级。\\n·每期组合成员活动称号的回响点数不互通，各等级之间的回响点数可被继承。\\n·完成活动卡片任务获取的回响点数，需要前往称号升级界面使用。\\n·关于神代类的“惜别谢幕”活动，由于对应活动歌曲空缺，可通过游玩歌曲《变身土豆》、《Showtime Ruler》、《CYBER PUNK DEAD BOY》中的任一首来积累任务进度。\"\n }\n ]\n}"
   },
   {
     "wordingKey": "WORD_SEKAI_ECHO_UNIT_STORY_VS",
@@ -13152,6 +14320,14 @@
     "value": "设置中"
   },
   {
+    "wordingKey": "WORD_SETUPGACHA_CURRENTSTEP",
+    "value": "当前进度"
+  },
+  {
+    "wordingKey": "WORD_SETUPGACHA_OPEN",
+    "value": "true"
+  },
+  {
     "wordingKey": "WORD_SET_IT_LATER",
     "value": "稍后设置"
   },
@@ -13166,6 +14342,18 @@
   {
     "wordingKey": "WORD_SET_PURCHASE",
     "value": "购买整套"
+  },
+  {
+    "wordingKey": "WORD_SE_V2_BOOST_INFO",
+    "value": "已消耗{0}体力。"
+  },
+  {
+    "wordingKey": "WORD_SE_V2_FINISH",
+    "value": "本次活动已结束。"
+  },
+  {
+    "wordingKey": "WORD_SE_V2_START",
+    "value": "ROUND{0}"
   },
   {
     "wordingKey": "WORD_SHAPE",
@@ -13190,6 +14378,10 @@
   {
     "wordingKey": "WORD_SHARE_CANCEL",
     "value": "已取消分享。"
+  },
+  {
+    "wordingKey": "WORD_SHARE_FAIL",
+    "value": "分享失败"
   },
   {
     "wordingKey": "WORD_SHARE_INFO_ID",
@@ -13266,6 +14458,10 @@
   {
     "wordingKey": "WORD_SHINING_WEEK_SOLD_OUT",
     "value": "本周已兑完"
+  },
+  {
+    "wordingKey": "WORD_SHOPBUY",
+    "value": "直接购买"
   },
   {
     "wordingKey": "WORD_SHOP_AD",
@@ -13405,7 +14601,7 @@
   },
   {
     "wordingKey": "WORD_SHORTAGE_FIXTURE_FOR_PRESET",
-    "value": "以下家具不足，无法按照预设布局布置。"
+    "value": "以下家具不足，无法按照预设布局布置。\n<color=#F36>*对应家具需要在所持物品中，或已处于当前区域才能被布置。<\/color>"
   },
   {
     "wordingKey": "WORD_SHOW_NOTE_LINE",
@@ -13538,6 +14734,30 @@
   {
     "wordingKey": "WORD_SKIP",
     "value": "跳过"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOJEWEL",
+    "value": "前往水晶页签"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOWEBSHOP",
+    "value": "前往官方商城"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOWEBSHOP_JEWEL_URL",
+    "value": "https:\/\/pay.nvsgames.cn\/payment\/5236\/topup?from_source=in_game&role_id={0}&goods_tab=cat_5236_20260918113950_rrgvbx"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOWEBSHOP_NOTICE",
+    "value": "官方商城可享专属折扣或额外加赠！\\n同款商品更优惠，是否前往？"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOWEBSHOP_RECOMMEND_URL",
+    "value": "https:\/\/pay.nvsgames.cn\/payment\/5236\/topup?from_source=in_game&role_id={0}&goods_tab=cat_5236_20260918114018_0dmbm2"
+  },
+  {
+    "wordingKey": "WORD_SKIPTOWEBSHOP_URL_PREFIX",
+    "value": "https:\/\/pay.nvsgames.cn\/payment\/5236\/topup?from_source=in_game&role_id={0}&"
   },
   {
     "wordingKey": "WORD_SKIP_BP",
@@ -13788,6 +15008,10 @@
     "value": "新手冲刺"
   },
   {
+    "wordingKey": "WORD_START_BIRTHDAY_PARTY",
+    "value": "邀请"
+  },
+  {
     "wordingKey": "WORD_START_CHEERFUL_CARNIVAL_EVENT_ANNOUNCE_TITLE",
     "value": "欢乐嘉年华活动"
   },
@@ -13806,6 +15030,10 @@
   {
     "wordingKey": "WORD_STATUS",
     "value": "数值"
+  },
+  {
+    "wordingKey": "WORD_STILL_SHORT",
+    "value": "还差"
   },
   {
     "wordingKey": "WORD_STOP_PERIOD",
@@ -13921,11 +15149,159 @@
   },
   {
     "wordingKey": "WORD_SUPPORTACTIVITY_RESULT_EFFECTNAME_1",
-    "value": "stage_midaccount_effect"
+    "value": "SekaiEffect"
   },
   {
     "wordingKey": "WORD_SUPPORTACTIVITY_RESULT_EFFECTNAME_2",
     "value": "stage_midaccount_bg"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_BACK_UNIT",
+    "value": "返回应援组合选择"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_FIRST_ROUND",
+    "value": "首周目"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_GET_POINT",
+    "value": "获得行动点！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_BADGE",
+    "value": "应援徽章"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_HONORMATERIAL_NOTENOUGH",
+    "value": "解锁或升级称号所需的材料不足。"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_LEVEL1",
+    "value": "等级1"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_LEVELUP",
+    "value": "称号升级！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_MAXLEVEL",
+    "value": "已达到最高等级"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_OWNED",
+    "value": "已获得"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_RELEASE_NOTICE",
+    "value": "本次活动已选择应援组合的角色称号，\n无法解锁其他组合的角色称号。"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_RELEASE_TIMEOUT",
+    "value": "当前不是活动期间，无法解锁应援称号。"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_UNIT_UNLOCK",
+    "value": "请选择应援组合奖励称号。"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_UNLOCK",
+    "value": "是否消耗10个应援徽章\n解锁该称号？"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_HONOR_UPGRTEMATERIAL_NOTICE",
+    "value": "升级所需徽章数量：{0}"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_MOVE",
+    "value": "前进！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_MULTI_ROUND",
+    "value": "多周目"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_NEXT_STAGE_REWARD_DISTANCE",
+    "value": "距下阶段奖励{0}格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_OPENHONOR",
+    "value": "前往称号升级"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_POINT",
+    "value": "行动点"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_SERVER_SUPPORT_DESC",
+    "value": "与「世界」的居民们携手前进吧！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_STAGE_REWARD_COMPLETE",
+    "value": "阶段奖励 达成！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_STAGE_TILE_REWARD",
+    "value": "阶段格奖励"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_STEPS_LEFT",
+    "value": "还有{0}步"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_SUPPORT_UNIT_CONFIRM",
+    "value": "是否确定应援该组合？\n（可获取应援组合的应援称号自选*1）"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_BLANK",
+    "value": "普通格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_BOX",
+    "value": "隐藏宝箱格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_COMBO",
+    "value": "连击格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_DANCE",
+    "value": "舞蹈格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_JUMP",
+    "value": "跳跃格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_MATERIAL_HIGH",
+    "value": "丰厚奖励格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_MATERIAL_LOW",
+    "value": "道具格（小）"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_MATERIAL_MIDDLE",
+    "value": "道具格（中）"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_STAGE",
+    "value": "阶段格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_SUP",
+    "value": "应援格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TILE_UNIT",
+    "value": "组合格"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TOTAL_REWARD",
+    "value": "全服应援奖励！"
+  },
+  {
+    "wordingKey": "WORD_SUPPORTV2_TOTAL_REWARD_PROGRESS",
+    "value": "全服奖励进度"
   },
   {
     "wordingKey": "WORD_SUPPORT_DECK_BONUS",
@@ -13954,6 +15330,10 @@
   {
     "wordingKey": "WORD_SUPPORT_UNIT_EDIT",
     "value": "支援组合"
+  },
+  {
+    "wordingKey": "WORD_SURETURN_PASSTIME",
+    "value": "1773028800000"
   },
   {
     "wordingKey": "WORD_SUSPENSION",
@@ -14012,6 +15392,14 @@
     "value": "点击特效"
   },
   {
+    "wordingKey": "WORD_TARGET_TAG",
+    "value": "对象标签"
+  },
+  {
+    "wordingKey": "WORD_TECHNICAL_SCORE_LIVE_MODE",
+    "value": "大赛模式"
+  },
+  {
     "wordingKey": "WORD_TEMPLATE_LAYOUT",
     "value": "模版"
   },
@@ -14022,6 +15410,10 @@
   {
     "wordingKey": "WORD_TEMP_LIMIT",
     "value": "暂时限制使用"
+  },
+  {
+    "wordingKey": "WORD_TEN_THOUSAND",
+    "value": "{0}万"
   },
   {
     "wordingKey": "WORD_TERM",
@@ -14066,6 +15458,14 @@
   {
     "wordingKey": "WORD_TICKET_EXCHANGE_SHOP",
     "value": "票券兑换所"
+  },
+  {
+    "wordingKey": "WORD_TILDE",
+    "value": "～"
+  },
+  {
+    "wordingKey": "WORD_TILE",
+    "value": "格"
   },
   {
     "wordingKey": "WORD_TIME_LIMIT_COLLABORATION_AREA",
@@ -14264,8 +15664,24 @@
     "value": "称号加成"
   },
   {
+    "wordingKey": "WORD_TOTAL_POWER_NO_LOWER_LIMIT",
+    "value": "无下限"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_POWER_NO_UPPER_LIMIT",
+    "value": "无上限"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_POWER_SP",
+    "value": "综合力"
+  },
+  {
     "wordingKey": "WORD_TOTAL_SCORE",
     "value": "合计得分"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_TIP",
+    "value": "全服应援奖励"
   },
   {
     "wordingKey": "WORD_TOURNAMENT_HIGH_SCORE",
@@ -14289,7 +15705,7 @@
   },
   {
     "wordingKey": "WORD_TO_CHEST",
-    "value": "前往收纳柜"
+    "value": "前往所持物品"
   },
   {
     "wordingKey": "WORD_TO_CURRENT_TIME_ANNOTATION",
@@ -14489,7 +15905,7 @@
   },
   {
     "wordingKey": "WORD_UNTIL_LIVE",
-    "value": "离开演"
+    "value": "距离开场"
   },
   {
     "wordingKey": "WORD_UPDATE",
@@ -14505,7 +15921,7 @@
   },
   {
     "wordingKey": "WORD_UP_TO_START",
-    "value": "离开演"
+    "value": "距离开场"
   },
   {
     "wordingKey": "WORD_USE",
@@ -14530,6 +15946,10 @@
   {
     "wordingKey": "WORD_VALUE_SHOP_NL",
     "value": "特惠礼包"
+  },
+  {
+    "wordingKey": "WORD_VETERAN_ROOM_ENGLISH",
+    "value": "VETERAN ROOM"
   },
   {
     "wordingKey": "Word_virtualChat_punish",
@@ -15036,6 +16456,14 @@
     "value": "进行招募"
   },
   {
+    "wordingKey": "WORD_WISH_LIST_TYPE_BLOOM_LIMITED",
+    "value": "绚烂节日限定"
+  },
+  {
+    "wordingKey": "WORD_WISH_LIST_TYPE_COLORFUL_LIMITED",
+    "value": "缤纷节日限定"
+  },
+  {
     "wordingKey": "WORD_WISH_LIST_TYPE_LIMITED",
     "value": "缤纷节日限定"
   },
@@ -15088,8 +16516,12 @@
     "value": "好"
   },
   {
+    "wordingKey": "WORD_YOU",
+    "value": "你"
+  },
+  {
     "wordingKey": "WORLD_BLOOM_CHAPTER_RANKING_REWARD",
-    "value": "第“%s”章%d 排行榜第%d名的奖励。"
+    "value": "“%s”章节%d 排行榜第%d名的奖励。"
   },
   {
     "wordingKey": "WORLD_BLOOM_OVERALL_RANKING_REWARD",
@@ -17677,7 +19109,7 @@
   },
   {
     "wordingKey": "W_C_680",
-    "value": "是否恢复强化体力5？"
+    "value": "是否恢复5强化体力？"
   },
   {
     "wordingKey": "W_C_681",
@@ -17785,7 +19217,7 @@
   },
   {
     "wordingKey": "W_C_704",
-    "value": "未使用世界通行证，\\n无法登录秘密商店。"
+    "value": "未使用世界月卡，\\n无法登录秘密商店。"
   },
   {
     "wordingKey": "W_C_705",
@@ -18221,7 +19653,7 @@
   },
   {
     "wordingKey": "W_C_802",
-    "value": "前往购买\\n世界通行证"
+    "value": "前往购买\\n世界月卡"
   },
   {
     "wordingKey": "W_C_803",
@@ -18312,32 +19744,300 @@
     "value": "更改"
   },
   {
+    "wordingKey": "W_C_823",
+    "value": "10w以上缩小\\n10w以上缩小\\nLeo\/need\\xD7Vivi"
+  },
+  {
+    "wordingKey": "W_C_824",
+    "value": "复制的卡片"
+  },
+  {
+    "wordingKey": "W_C_825",
+    "value": "举办时间"
+  },
+  {
+    "wordingKey": "W_C_826",
+    "value": "年"
+  },
+  {
+    "wordingKey": "W_C_827",
+    "value": "以下家具布置有问题。\\n要删除相关家具并保存吗？"
+  },
+  {
+    "wordingKey": "W_C_828",
+    "value": "家具一览"
+  },
+  {
+    "wordingKey": "W_C_829",
+    "value": "'ABCDEABCDEABCDEABCDE"
+  },
+  {
     "wordingKey": "W_C_83",
     "value": "未领取奖励。\\r\\n请选择领取1件奖励。"
+  },
+  {
+    "wordingKey": "W_C_830",
+    "value": "请确认发布内容，并输入发布名和个性留言。"
+  },
+  {
+    "wordingKey": "W_C_831",
+    "value": "ABCDEABCDEABCDEABCDE"
+  },
+  {
+    "wordingKey": "W_C_832",
+    "value": "将<color=#F59>□□□□■□□□□◆<\/color>的预设布局布置到我的「世界」"
+  },
+  {
+    "wordingKey": "W_C_833",
+    "value": "[边框]"
+  },
+  {
+    "wordingKey": "W_C_834",
+    "value": "正在拍照……"
+  },
+  {
+    "wordingKey": "W_C_835",
+    "value": "主题"
+  },
+  {
+    "wordingKey": "W_C_836",
+    "value": "主题□■题□■题"
+  },
+  {
+    "wordingKey": "W_C_837",
+    "value": "发布名最多16个字符◆□□□□■□"
+  },
+  {
+    "wordingKey": "W_C_838",
+    "value": "2024\/09\/30 20:59截止"
+  },
+  {
+    "wordingKey": "W_C_839",
+    "value": "截止至2026\/03\/09 23:59"
   },
   {
     "wordingKey": "W_C_84",
     "value": "第8话"
   },
   {
+    "wordingKey": "W_C_840",
+    "value": "\\xD799999"
+  },
+  {
+    "wordingKey": "W_C_841",
+    "value": "热情黄天露"
+  },
+  {
+    "wordingKey": "W_C_842",
+    "value": "I"
+  },
+  {
+    "wordingKey": "W_C_843",
+    "value": "及其他3种"
+  },
+  {
+    "wordingKey": "W_C_844",
+    "value": "请拍摄发布到我的「世界」百景的照片。"
+  },
+  {
+    "wordingKey": "W_C_845",
+    "value": "未发布"
+  },
+  {
+    "wordingKey": "W_C_846",
+    "value": "已发布"
+  },
+  {
+    "wordingKey": "W_C_847",
+    "value": "主题“１２３４５６７８９０１２３４５６７８”"
+  },
+  {
+    "wordingKey": "W_C_848",
+    "value": "TODO: 特辑编号实装"
+  },
+  {
+    "wordingKey": "W_C_849",
+    "value": "17人"
+  },
+  {
     "wordingKey": "W_C_85",
     "value": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊"
+  },
+  {
+    "wordingKey": "W_C_850",
+    "value": "布置数"
+  },
+  {
+    "wordingKey": "W_C_851",
+    "value": "Leader"
+  },
+  {
+    "wordingKey": "W_C_852",
+    "value": "排行榜"
+  },
+  {
+    "wordingKey": "W_C_853",
+    "value": "确认礼包内容详情"
+  },
+  {
+    "wordingKey": "W_C_854",
+    "value": "登录"
+  },
+  {
+    "wordingKey": "W_C_855",
+    "value": "玩家等级达到30级"
+  },
+  {
+    "wordingKey": "W_C_856",
+    "value": "搜索"
+  },
+  {
+    "wordingKey": "W_C_857",
+    "value": "重置"
+  },
+  {
+    "wordingKey": "W_C_858",
+    "value": "最新一期"
+  },
+  {
+    "wordingKey": "W_C_859",
+    "value": "评选大赛举办中"
   },
   {
     "wordingKey": "W_C_86",
     "value": "活动期间的消耗数量<color=#ff5599>最多可设置为{0}<\/color>。"
   },
   {
+    "wordingKey": "W_C_860",
+    "value": "评选大赛举办中"
+  },
+  {
+    "wordingKey": "W_C_861",
+    "value": "请输入发布名。"
+  },
+  {
+    "wordingKey": "W_C_862",
+    "value": "请输入个性留言。"
+  },
+  {
+    "wordingKey": "W_C_863",
+    "value": "派对可在纪念日当天\\n开始举办。"
+  },
+  {
+    "wordingKey": "W_C_864",
+    "value": "出发"
+  },
+  {
+    "wordingKey": "W_C_866",
+    "value": "详情"
+  },
+  {
+    "wordingKey": "W_C_867",
+    "value": "发布到\\n这个主题"
+  },
+  {
+    "wordingKey": "W_C_868",
+    "value": "超过10w缩小\\n超过10w缩小\\nLeo\/need×Vivid Bad SQUAD"
+  },
+  {
+    "wordingKey": "W_C_869",
+    "value": "将<color=#F59>□□□□■□□□□◆<\/color>的布局布置到我的「世界」。 \\n现在布置的家具会被清理，是否继续？ \\n\\n<color=#F36>*目前布置在我的「世界」中的家具会被清理后重新布置。<\/color>"
+  },
+  {
     "wordingKey": "W_C_87",
     "value": "是否消耗990水晶\\n来恢复99演出能量？"
+  },
+  {
+    "wordingKey": "W_C_870",
+    "value": "服装名称"
+  },
+  {
+    "wordingKey": "W_C_871",
+    "value": "玩家等级达到30级\\n"
+  },
+  {
+    "wordingKey": "W_C_872",
+    "value": "及其他5种"
+  },
+  {
+    "wordingKey": "W_C_873",
+    "value": "无上限"
+  },
+  {
+    "wordingKey": "W_C_874",
+    "value": "无下限"
+  },
+  {
+    "wordingKey": "W_C_875",
+    "value": "·游玩演出或在我的「世界」采集会使茶歇时间条上升。\\n·根据演出时的歌曲以及采集时获得的采集物，茶歇时间条的增加幅度也会有所不同。\\n·当茶歇时间条达到100%后，将无法通过游玩演出或在我的「世界」采集来获得活动积分和活动徽章。\\n·不进行演出和采集，休息时间每达到30分钟，茶歇时间条就会下降。\\n\\n*自动演出和挑战演出不会使茶歇时间条上升，即便茶歇时间条达到100%仍能获得活动积分和徽章。\\n*详情请见“常见问题”。"
+  },
+  {
+    "wordingKey": "W_C_876",
+    "value": "名称 名称"
+  },
+  {
+    "wordingKey": "W_C_877",
+    "value": "未设置"
+  },
+  {
+    "wordingKey": "W_C_878",
+    "value": "（无限制："
+  },
+  {
+    "wordingKey": "W_C_879",
+    "value": "999(第1个) \/ 999(第2个～)"
   },
   {
     "wordingKey": "W_C_88",
     "value": "MAX"
   },
   {
+    "wordingKey": "W_C_880",
+    "value": "□□□□□□□□□□□□□□□□□□□□\\n□□□□□□□□□□□□□□□□□□□□\\n□□□□□□□□□□□□□□□□□□□□"
+  },
+  {
+    "wordingKey": "W_C_881",
+    "value": "参加者正在选曲……请稍候。"
+  },
+  {
+    "wordingKey": "W_C_882",
+    "value": "999 (第1个) \/ 999 (第2个～)"
+  },
+  {
+    "wordingKey": "W_C_883",
+    "value": "家具名称超过16个字符则滚动显示的设计图"
+  },
+  {
+    "wordingKey": "W_C_884",
+    "value": "9999(第1个) \/ 9999(第2个～)"
+  },
+  {
+    "wordingKey": "W_C_885",
+    "value": "合计布局点数"
+  },
+  {
+    "wordingKey": "W_C_886",
+    "value": "距离完全恢复还有<color=#ff5599>00:00<\/color>"
+  },
+  {
+    "wordingKey": "W_C_887",
+    "value": "无上限"
+  },
+  {
+    "wordingKey": "W_C_888",
+    "value": "无下限"
+  },
+  {
+    "wordingKey": "W_C_889",
+    "value": "成员确定"
+  },
+  {
     "wordingKey": "W_C_89",
     "value": "10倍"
+  },
+  {
+    "wordingKey": "W_C_890",
+    "value": "关于茶歇时间条"
   },
   {
     "wordingKey": "W_C_9",
